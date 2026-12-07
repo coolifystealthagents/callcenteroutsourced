@@ -1,3 +1,4 @@
+import { prunedBlogSlugs } from './pruned-articles';
 import { august13ReplacementBlogBatch } from './blog-aug13-replacements';
 import { august14BlogBatch } from './blog-aug14';
 import { august17BlogBatch } from './blog-aug17';
@@ -1029,7 +1030,7 @@ const routedBlogPosts = [...baseBlogPosts, ...dailyBlogBatch, ...august11BlogBat
   return withoutDuplicate;
 }, [] as BlogPost[]);
 
-export const blogPosts: readonly BlogPost[] = routedBlogPosts.sort((a, b) => {
+export const blogPosts: readonly BlogPost[] = routedBlogPosts.filter((post) => !prunedBlogSlugs.has(post.slug)).sort((a, b) => {
   const dateOrder = (b.published ?? '').localeCompare(a.published ?? '');
   return dateOrder || a.slug.localeCompare(b.slug);
 });
