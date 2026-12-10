@@ -1,0 +1,324 @@
+{
+  "answering-service-appointment-scheduling": {
+    "title": "Answering Service with Appointment Scheduling: Outsourced Inbound and Outbound Scheduling",
+    "group": "inbound",
+    "workflow": [
+      "Inbound appointment booking and calendar coordination",
+      "Outbound appointment setting and reminders",
+      "After-hours question handling and urgent call triage"
+    ],
+    "example": "A caller has an existing appointment under a different location. Confirm the booking reference and apply the agreed reschedule rules before offering a new slot.",
+    "deliverable": "An appointment call flow, confirmation checklist and booking exception log.",
+    "owner": "The scheduling or fulfillment owner sets capacity, required fields and escalation rules. The call team follows approved hours and scripts.",
+    "photo": "/confirmed-services/answering-service-appointment-scheduling.jpg",
+    "alt": "Finishing the last open item before leaving"
+  },
+  "order-taking-service": {
+    "title": "Outsourced Order Taking & Order Management Support",
+    "group": "inbound",
+    "workflow": [
+      "Phone & Omnichannel Order Entry",
+      "Order Status, Changes & Cancellations",
+      "Order Accuracy Reporting"
+    ],
+    "example": "A bulk order exceeds available case quantities. Record the requested count and route the substitution decision to fulfillment.",
+    "deliverable": "An order intake form, disposition log and sample order accuracy review.",
+    "owner": "The scheduling or fulfillment owner sets capacity, required fields and escalation rules. The call team follows approved hours and scripts.",
+    "photo": "/confirmed-services/order-taking-service.jpg",
+    "alt": "A quiet moment immediately after the task"
+  },
+  "ecommerce-customer-support-outsourcing": {
+    "title": "Ecommerce Customer Support Outsourcing for Shopper Inquiries",
+    "group": "shop",
+    "workflow": [
+      "Phone, Email and Chat Coverage",
+      "Buying Journey Support Planning",
+      "Seasonal Demand Scaling"
+    ],
+    "example": "A seasonal offer generates delayed delivery questions on chat and phone. Publish one approved update and tag unresolved shipments for fulfillment.",
+    "deliverable": "A peak coverage plan and order issue queue organized by channel and escalation.",
+    "owner": "The merchant owns credits, returns, rewards exceptions and shipment commitments. Agents record the policy and evidence used on the call.",
+    "photo": "/confirmed-services/ecommerce-customer-support-outsourcing.jpg",
+    "alt": "Following up on one missing piece"
+  },
+  "ecommerce-returns-and-exchanges-support": {
+    "title": "Returns and Exchanges Customer Support Outsourcing",
+    "group": "shop",
+    "workflow": [
+      "Returns Policy Handling",
+      "Exchange Request Processing",
+      "Post-Purchase Follow-Up"
+    ],
+    "example": "An exchange is approved but the requested size is out of stock. Confirm the policy and send the customer an approved next-step message.",
+    "deliverable": "A returns decision tree, exchange status register and interaction QA checklist.",
+    "owner": "The merchant owns credits, returns, rewards exceptions and shipment commitments. Agents record the policy and evidence used on the call.",
+    "photo": "/confirmed-services/ecommerce-returns-and-exchanges-support.jpg",
+    "alt": "Receiving the first work item of a shift"
+  },
+  "shopify-store-customer-support": {
+    "title": "Shopify Customer Service Outsourcing for DTC Brands",
+    "group": "shop",
+    "workflow": [
+      "DTC Brand Support Coverage",
+      "Product Drop Surge Staffing",
+      "Shopify Order and Product Questions"
+    ],
+    "example": "A promoted SKU sells out during launch. Agents check Shopify inventory, use the approved offer language and hand disputed cases to the merchant.",
+    "deliverable": "A Shopify launch-day queue plan, knowledge base excerpt and branded contact script.",
+    "owner": "The merchant owns credits, returns, rewards exceptions and shipment commitments. Agents record the policy and evidence used on the call.",
+    "photo": "/confirmed-services/shopify-store-customer-support.jpg",
+    "alt": "One person reviewing a routine correction"
+  },
+  "bilingual-english-spanish-support": {
+    "title": "Bilingual English and Spanish Customer Support",
+    "group": "ops",
+    "workflow": [
+      "Bilingual voice and digital channel coverage",
+      "Language-specific training and QA calibration",
+      "English vs. Spanish quality-score reporting"
+    ],
+    "example": "An address instruction changes midway through a Spanish call. Verify the new instruction using the customer's chosen language before sending the handoff.",
+    "deliverable": "English and Spanish scripts and a shared QA scorecard scoped to approved hours.",
+    "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
+    "photo": "/confirmed-services/bilingual-english-spanish-support.jpg",
+    "alt": "Sorting completed and outstanding work"
+  },
+  "multilingual-customer-support-outsourcing": {
+    "title": "Multilingual Customer Support Services",
+    "group": "ops",
+    "workflow": [
+      "Supported Languages and Native Agents",
+      "Language Quality Assurance Process",
+      "Localized Tone and Style Guides"
+    ],
+    "example": "A requested language is outside the agreed staffed window. Offer the approved interpreter or callback route and keep the preferred language in the ticket.",
+    "deliverable": "A language coverage matrix, fallback routing map and sample language QA form.",
+    "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
+    "photo": "/confirmed-services/multilingual-customer-support-outsourcing.jpg",
+    "alt": "The person responsible taking a call"
+  },
+  "b2b-appointment-setting": {
+    "title": "B2B Appointment Setting Services",
+    "group": "outbound",
+    "workflow": [
+      "Appointment Setting Program Overview",
+      "SDR Performance Coaching & Management",
+      "Appointment Setting Pricing & Program Structure"
+    ],
+    "example": "A prospect wants a product demo but their territory is uncovered. Confirm fit and request the sales owner's decision before booking.",
+    "deliverable": "A qualified meeting intake, assignment rule and no-show disposition report.",
+    "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
+    "photo": "/confirmed-services/b2b-appointment-setting.jpg",
+    "alt": "Someone retrieving an item from its normal storage"
+  },
+  "outbound-sales-lead-generation-calls": {
+    "title": "Outbound Lead Generation Calling for Sales Pipeline",
+    "group": "outbound",
+    "workflow": [
+      "Cold list, inbound follow-up, and event contact calling",
+      "Agent training on client scripts, offers, and brand voice",
+      "Pilot-to-full-scale seat ramp plan"
+    ],
+    "example": "A prospect routes the agent to a new buyer. Check the new contact against approved criteria and call rules before scheduling another touch.",
+    "deliverable": "A pilot call plan, redacted dispositions and a quality review tied to qualification criteria.",
+    "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
+    "photo": "/confirmed-services/outbound-sales-lead-generation-calls.jpg",
+    "alt": "Checking a discrepancy against a second source"
+  },
+  "tsr-compliant-outbound-calling": {
+    "title": "Outbound calling policy and quality controls",
+    "group": "outbound",
+    "workflow": [
+      "Pacing, ring time, and opt-out handling controls",
+      "Weekly QA review of recorded calls against disclosure requirements",
+      "Data protection and payment data security protocols"
+    ],
+    "example": "A contact asks to stop receiving calls. Apply the approved suppression process and flag any active lists that may have received the same record.",
+    "deliverable": "A reviewed script, suppression workflow and outbound QA review template.",
+    "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
+    "photo": "/confirmed-services/tsr-compliant-outbound-calling.jpg",
+    "alt": "A brief question between two colleagues"
+  },
+  "proactive-customer-notification-calls": {
+    "title": "Proactive Service Alert and Payment Reminder Calls",
+    "group": "outbound",
+    "workflow": [
+      "Service alert and schedule change call workflows",
+      "Payment reminder call scripts and escalation rules",
+      "Opt-out handling and call pacing controls"
+    ],
+    "example": "A delivery window shifts after the customer was called. Update the queue to prevent stale reminders and route affected cases to dispatch.",
+    "deliverable": "A notification script and attempts report with callback, consent and exception outcomes.",
+    "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
+    "photo": "/confirmed-services/proactive-customer-notification-calls.jpg",
+    "alt": "An informal walk-through in the working space"
+  },
+  "customer-data-verification-service": {
+    "title": "Customer Data Verification Call Services",
+    "group": "ops",
+    "workflow": [
+      "Verification Call Scripts and Contact Workflow",
+      "Data Accuracy Reports and Error Tracking",
+      "Record Update and Quality Review Process"
+    ],
+    "example": "A caller offers a new address for a shared account. Use the approved verification steps and queue the correction before editing the master record.",
+    "deliverable": "An approved verification script and a report separating confirmed, corrected and unresolved details.",
+    "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
+    "photo": "/confirmed-services/customer-data-verification-service.jpg",
+    "alt": "Preparing an item for handoff"
+  },
+  "inactive-account-reactivation": {
+    "title": "Inactive Customer Re-Engagement Calling",
+    "group": "outbound",
+    "workflow": [
+      "Cold Calling Existing Accounts",
+      "Engaging Inactive Customers",
+      "Re-Opening the Conversation"
+    ],
+    "example": "A former subscriber asks for clarification on why the old plan ended. Hand the issue to account support and close the outbound disposition accurately.",
+    "deliverable": "A reactivation call guide and response report with prior account notes and owner handoff.",
+    "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
+    "photo": "/refresh-20261112/7682339.webp",
+    "alt": "Customer contact staff working at their desks"
+  },
+  "win-back-campaign-design": {
+    "title": "Custom Win-Back Campaign Design",
+    "group": "outbound",
+    "workflow": [
+      "Custom Campaign Design",
+      "Program Manager Partnership",
+      "Alignment with Sales Objectives"
+    ],
+    "example": "A test group includes accounts who left because a product was discontinued. Suppress those records until eligibility and the offer are confirmed.",
+    "deliverable": "A win-back plan with eligibility, approved messages, opt-outs and outcome definitions.",
+    "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
+    "photo": "/refresh-20261112/7709185.webp",
+    "alt": "Customer contact staff working at their desks"
+  },
+  "after-hours-logistics-support": {
+    "title": "After Hours Support for Logistics Industry",
+    "group": "ops",
+    "workflow": [
+      "Overnight Call Handling",
+      "Ticket Creation & Escalation",
+      "Coverage Customization"
+    ],
+    "example": "A driver reports a missed delivery window after dispatch closes. Capture location, load reference and recipient availability before following the dispatch escalation map.",
+    "deliverable": "A shift handoff and after-hours escalation register with dispatch owners.",
+    "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
+    "photo": "/refresh-20261112/7709224-20261114.webp",
+    "alt": "Customer contact staff working at their desks"
+  },
+  "insurance-claims-intake-call-center-services": {
+    "title": "Outsourced Insurance Claims Intake Call Center",
+    "group": "inbound",
+    "workflow": [
+      "First notice of loss intake and claimant detail capture",
+      "Claims triage and routing to the right adjuster or team",
+      "Intake scripts, policy-detail verification and handoff documentation"
+    ],
+    "example": "A caller reports water damage but cannot supply a policy number. Capture the approved intake fields and queue the adjuster without discussing coverage.",
+    "deliverable": "A first-notice intake guide, incident receipt and routing record for licensed staff.",
+    "owner": "The scheduling or fulfillment owner sets capacity, required fields and escalation rules. The call team follows approved hours and scripts.",
+    "photo": "/refresh-20261112/8101448.webp",
+    "alt": "Customer contact staff working at their desks"
+  },
+  "financial-services-call-center-outsourcing": {
+    "title": "Financial Services and Lender Servicing Call Center Outsourcing",
+    "group": "ops",
+    "workflow": [
+      "Inbound servicing calls such as payment updates and account inquiries",
+      "Collections reminder calls with compliant scripting",
+      "Customer win-back and retention outreach for lending and finance accounts"
+    ],
+    "example": "A customer disputes an account fee. Verify only the approved details, record the request and route it to the bank's authorized team for review.",
+    "deliverable": "Approved account-support scripts and a disposition report with protected escalation fields.",
+    "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
+    "photo": "/refresh-20261112/8204358.webp",
+    "alt": "Customer contact staff working at their desks"
+  },
+  "live-chat-support-outsourcing-services": {
+    "title": "Live Chat Support Outsourcing for Omnichannel Customer Care",
+    "group": "ops",
+    "workflow": [
+      "Chat agent staffing and 24/7 shift coverage",
+      "Chat channel setup and CRM or helpdesk integration",
+      "Response-time, resolution and quality monitoring"
+    ],
+    "example": "A customer attaches a screenshot with confidential details. Follow the approved handling process and route the ticket to the privacy-aware support owner.",
+    "deliverable": "A chat workflow with response templates, QA scorecard and queue service report.",
+    "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
+    "photo": "/refresh-20261112/8204360.webp",
+    "alt": "Customer contact staff working at their desks"
+  },
+  "help-desk-support-outsourcing": {
+    "title": "Outsourced Help Desk and Technical Support",
+    "group": "ops",
+    "workflow": [
+      "Tier one technical support scope",
+      "Help desk ticket management",
+      "Escalation and knowledge base process"
+    ],
+    "example": "A user can sign in but their role changed after a team transfer. Capture the ticket through the approved identity workflow and route it to IT.",
+    "deliverable": "A triage runbook and ticket report with category, escalation owner and open incidents.",
+    "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
+    "photo": "/refresh-20261112/8204396.webp",
+    "alt": "Customer contact staff working at their desks"
+  },
+  "loyalty-and-account-help-support": {
+    "title": "Loyalty Program and Customer Account Support Outsourcing",
+    "group": "shop",
+    "workflow": [
+      "Loyalty Program Inquiries",
+      "Account Access and Update Help",
+      "Customer Retention Follow-Up"
+    ],
+    "example": "A reward is missing after an exchange. Check the approved reward rules and escalate the cancellation or adjustment decision to the merchant.",
+    "deliverable": "A loyalty support decision guide and an account issue register.",
+    "owner": "The merchant owns credits, returns, rewards exceptions and shipment commitments. Agents record the policy and evidence used on the call.",
+    "photo": "/refresh-20261112/8867275-20261114.webp",
+    "alt": "Customer contact staff working at their desks"
+  },
+  "decision-maker-outreach": {
+    "title": "Decision-Maker Appointment Scheduling",
+    "group": "outbound",
+    "workflow": [
+      "Decision-Maker Targeting Approach",
+      "Qualification Criteria for Appointments",
+      "Pipeline Acceleration Results"
+    ],
+    "example": "The listed director has left the business. Document the replacement lead's stated responsibility and verify outreach eligibility before making contact.",
+    "deliverable": "A role-qualified appointment register with source, permission and handoff notes.",
+    "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
+    "photo": "/refresh-20261112/8867429.webp",
+    "alt": "Customer contact staff working at their desks"
+  },
+  "sdr-outsourcing": {
+    "title": "Managed SDR Team with Performance Coaching",
+    "group": "outbound",
+    "workflow": [
+      "SDR Team Structure",
+      "Performance Coaching Process",
+      "Ongoing SDR Training Program"
+    ],
+    "example": "A prospect requests a follow-up after a budget review. Log the timing and qualifying detail so the assigned SDR can pick up the thread.",
+    "deliverable": "An SDR conversation guide, review scorecard and next-action report.",
+    "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
+    "photo": "/refresh-20261112/8867471.webp",
+    "alt": "Customer contact staff working at their desks"
+  },
+  "outsourced-sales-support": {
+    "title": "Outsourced Sales Support and Lead Generation",
+    "group": "outbound",
+    "workflow": [
+      "Lead generation and outreach",
+      "Lead nurturing and follow-up",
+      "Conversion tracking and reporting"
+    ],
+    "example": "An appointment request arrives after the sales owner changes. Confirm new account ownership and route the conversation notes to the correct desk.",
+    "deliverable": "A sales support queue linking contact attempts, qualification and accepted handoffs.",
+    "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
+    "photo": "/refresh-20261112/bacolod-team.png",
+    "alt": "Customer contact staff working at their desks"
+  }
+}
