@@ -1,0 +1,9 @@
+.call-directory-nav { display: flex; flex-wrap: wrap; gap: .8rem 1.5rem; padding-block: 1rem; border-block: 1px solid currentColor; }
+.call-directory-nav a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.call-directory-group { padding-block: clamp(1.4rem, 3vw, 2.8rem); }
+.call-directory-group > h3 { margin-block: 0 1.15rem; font-size: clamp(1.4rem, 3vw, 2.5rem); }
+.call-directory-group .rf-card-body h4 { margin-top: 0; font-size: clamp(1.05rem, 2vw, 1.45rem); }
+.call-handoff { padding-block: clamp(1.5rem, 4vw, 3.75rem); border-block: 1px solid currentColor; }
+.call-handoff p { max-width: 68ch; line-height: 1.65; }
+.ip-wrap.call-faq { width: min(90%, 52rem); display: block; margin-inline: auto; }
+.call-faq h2 { text-align: center; }
