@@ -1,0 +1,222 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/after-hours-logistics-support",
+        "title": "After Hours Support for Logistics Industry",
+        "image": "/refresh-20261112/7709224-20261114.webp"
+      },
+      {
+        "path": "/services/order-management-support",
+        "title": "Order Management Support",
+        "image": "/service-editorial/order-management-support.jpg"
+      },
+      {
+        "path": "/services/tsr-compliant-outbound-calling",
+        "title": "Outbound calling policy and quality controls",
+        "image": "/confirmed-services/tsr-compliant-outbound-calling.jpg"
+      },
+      {
+        "path": "/services/order-taking-service",
+        "title": "Outsourced Order Taking & Order Management Support",
+        "image": "/confirmed-services/order-taking-service.jpg"
+      },
+      {
+        "path": "/services/survey-and-feedback-calls",
+        "title": "Survey and Feedback Calls",
+        "image": "/service-editorial/survey-and-feedback-calls.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/answering-service-appointment-scheduling",
+        "title": "Answering and Appointment Scheduling",
+        "image": "/confirmed-services/answering-service-appointment-scheduling.jpg"
+      },
+      {
+        "path": "/services/bilingual-english-spanish-support",
+        "title": "Bilingual English and Spanish Customer Support",
+        "image": "/confirmed-services/bilingual-english-spanish-support.jpg"
+      },
+      {
+        "path": "/services/operations-support",
+        "title": "Call Center Operations Support",
+        "image": "/refresh-20261112/8867471.webp"
+      },
+      {
+        "path": "/services/reporting-and-qa",
+        "title": "Call Center Reporting and QA",
+        "image": "/service-directory-photos/reporting-and-qa.webp"
+      },
+      {
+        "path": "/services/customer-data-verification-service",
+        "title": "Customer Data Verification Call Services",
+        "image": "/confirmed-services/customer-data-verification-service.jpg"
+      },
+      {
+        "path": "/services/customer-support",
+        "title": "Customer Support Staffing",
+        "image": "/refresh-20261112/8204358.webp"
+      },
+      {
+        "path": "/services/customer-win-back-support",
+        "title": "Customer Win-Back Support",
+        "image": "/service-editorial/customer-win-back-support.jpg"
+      },
+      {
+        "path": "/services/ecommerce-customer-support-outsourcing",
+        "title": "Ecommerce Customer Support Outsourcing for Shopper Inquiries",
+        "image": "/confirmed-services/ecommerce-customer-support-outsourcing.jpg"
+      },
+      {
+        "path": "/services/inactive-account-reactivation",
+        "title": "Inactive Customer Re-Engagement Calling",
+        "image": "/refresh-20261112/7682339.webp"
+      },
+      {
+        "path": "/services/inbound-call-handling",
+        "title": "Inbound Call Handling",
+        "image": "/service-editorial/inbound-call-handling.jpg"
+      },
+      {
+        "path": "/services/live-chat-support-outsourcing-services",
+        "title": "Live Chat Support Outsourcing for Omnichannel Customer Care",
+        "image": "/refresh-20261112/8204360.webp"
+      },
+      {
+        "path": "/services/loyalty-and-account-help-support",
+        "title": "Loyalty Program and Customer Account Support Outsourcing",
+        "image": "/refresh-20261112/8867275-20261114.webp"
+      },
+      {
+        "path": "/services/multilingual-customer-support-outsourcing",
+        "title": "Multilingual Customer Support Services",
+        "image": "/confirmed-services/multilingual-customer-support-outsourcing.jpg"
+      },
+      {
+        "path": "/services/omnichannel-customer-support",
+        "title": "Omnichannel Customer Support",
+        "image": "/refresh-20261112/7709185.webp"
+      },
+      {
+        "path": "/services/insurance-claims-intake-call-center-services",
+        "title": "Outsourced Insurance Claims Intake Call Center",
+        "image": "/refresh-20261112/8101448.webp"
+      },
+      {
+        "path": "/services/ecommerce-returns-and-exchanges-support",
+        "title": "Returns and Exchanges Customer Support Outsourcing",
+        "image": "/confirmed-services/ecommerce-returns-and-exchanges-support.jpg"
+      },
+      {
+        "path": "/services/shopify-store-customer-support",
+        "title": "Shopify Customer Service Outsourcing for DTC Brands",
+        "image": "/confirmed-services/shopify-store-customer-support.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/b2b-appointment-setting",
+        "title": "B2B Appointment Setting Services",
+        "image": "/confirmed-services/b2b-appointment-setting.jpg"
+      },
+      {
+        "path": "/services/decision-maker-outreach",
+        "title": "Decision-Maker Appointment Scheduling",
+        "image": "/refresh-20261112/8867429.webp"
+      },
+      {
+        "path": "/services/dispatch-coordination",
+        "title": "Dispatch Coordination",
+        "image": "/refresh-20261112/8204396.webp"
+      },
+      {
+        "path": "/services/outbound-appointment-setting",
+        "title": "Outbound Appointment Setting",
+        "image": "/service-editorial/outbound-appointment-setting.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/collections-reminder-calls",
+        "title": "Collections Reminder Calls",
+        "image": "/service-editorial/collections-reminder-calls.jpg"
+      },
+      {
+        "path": "/services/financial-services-call-center-outsourcing",
+        "title": "Financial Services and Lender Servicing Call Center Outsourcing",
+        "image": "/service-directory-photos/financial-services-call-center-outsourcing.webp"
+      },
+      {
+        "path": "/services/proactive-customer-notification-calls",
+        "title": "Proactive Service Alert and Payment Reminder Calls",
+        "image": "/confirmed-services/proactive-customer-notification-calls.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/help-desk-support-outsourcing",
+        "title": "Outsourced Help Desk and Technical Support",
+        "image": "/service-directory-photos/help-desk-support-outsourcing.webp"
+      },
+      {
+        "path": "/services/tier-one-technical-support",
+        "title": "Tier-One Technical Support",
+        "image": "/service-editorial/tier-one-technical-support.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/win-back-campaign-design",
+        "title": "Custom Win-Back Campaign Design",
+        "image": "/service-directory-photos/win-back-campaign-design.webp"
+      },
+      {
+        "path": "/services/outbound-sales-lead-generation-calls",
+        "title": "Outbound Lead Generation Calling for Sales Pipeline",
+        "image": "/confirmed-services/outbound-sales-lead-generation-calls.jpg"
+      },
+      {
+        "path": "/services/outsourced-sales-support",
+        "title": "Outsourced Sales Support and Lead Generation",
+        "image": "/service-photography/outsourced-sales-support.webp"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/sdr-outsourcing",
+        "title": "Managed SDR Team with Performance Coaching",
+        "image": "/service-directory-photos/sdr-outsourcing.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/workforce-reporting-support",
+        "title": "Workforce Reporting Support",
+        "image": "/service-editorial/workforce-reporting-support.jpg"
+      }
+    ]
+  }
+]
