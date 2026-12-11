@@ -42,7 +42,8 @@
           "question": "What should we review before agents take live contacts?",
           "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
         }
-      ]
+      ],
+      "heading": "Answering and Appointment Scheduling"
     }
   },
   "order-taking-service": {
