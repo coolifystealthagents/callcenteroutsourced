@@ -13,4 +13,5 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){con
   if (offering) return <><Header/><main id="main-content"><ConfirmedOffering offering={offering} /></main><Footer/></>;
   const v=fleetServices.find(x=>x.slug===slug);if(!v)notFound();const content={slug,audience:v.audience,problem:v.problem,inputs:v.sourceRecords,work:v.tasks,outputs:v.outputs,controls:v.controls,boundaries:[...v.boundaries,...v.managerApprovals],scenarios:[...v.startingScenarios,v.example],workflow:v.workflow,faqs:v.faqs,extra:[{title:'Your first week',items:v.firstWeek}]};
 const display=data.services.find(x=>x.slug===slug)!;const schema={'@context':'https://schema.org','@type':'Service',name:display.title,description:display.description,url:'https://callcenteroutsourced.com/services/'+slug,provider:{'@type':'Organization',name:data.brand}};
-return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema)}}/><Header/><main id="main-content"><ServiceDetail content={content}/></main><Footer/></>}
+return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema)}}/><Header/><main id="main-content"><ServiceDetail content={content}/>{slug==="operations-support"&&<ScopeExample id={slug}/>}</main><Footer/></>}
+import ScopeExample from "../ScopeExample";
