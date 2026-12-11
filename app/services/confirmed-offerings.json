@@ -11,7 +11,39 @@
     "deliverable": "An appointment call flow, confirmation checklist and booking exception log.",
     "owner": "The scheduling or fulfillment owner sets capacity, required fields and escalation rules. The call team follows approved hours and scripts.",
     "photo": "/confirmed-services/answering-service-appointment-scheduling.jpg",
-    "alt": "Finishing the last open item before leaving"
+    "alt": "Finishing the last open item before leaving",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Set appointment types, booking rules, verified hours and required intake fields. Choose which changes the call team can make inside the booking system.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "List the common reasons customers contact the line and which details the team can verify during the interaction. Use a different route for callbacks that require a specialist."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return confirmations, cancellation notices and held requests with the relevant appointment reference.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A caller needs a different site but mentions a booking under another name. Confirm the required details and route instead of creating a duplicate.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "order-taking-service": {
     "title": "Outsourced Order Taking & Order Management Support",
@@ -25,7 +57,39 @@
     "deliverable": "An order intake form, disposition log and sample order accuracy review.",
     "owner": "The scheduling or fulfillment owner sets capacity, required fields and escalation rules. The call team follows approved hours and scripts.",
     "photo": "/confirmed-services/order-taking-service.jpg",
-    "alt": "A quiet moment immediately after the task"
+    "alt": "A quiet moment immediately after the task",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Use current product identifiers, approved availability information and required shipping or pickup fields. Record when an order can be entered and when a buyer must confirm details.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "List the common reasons customers contact the line and which details the team can verify during the interaction. Use a different route for callbacks that require a specialist."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return order lines, quantities, delivery choice and unresolved exceptions for the order owner.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "An item is unavailable in the requested size. Give approved alternatives or assign a callback rather than substituting a different item automatically.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "ecommerce-customer-support-outsourcing": {
     "title": "Ecommerce Customer Support Outsourcing for Shopper Inquiries",
@@ -39,7 +103,39 @@
     "deliverable": "A peak coverage plan and order issue queue organized by channel and escalation.",
     "owner": "The merchant owns credits, returns, rewards exceptions and shipment commitments. Agents record the policy and evidence used on the call.",
     "photo": "/confirmed-services/ecommerce-customer-support-outsourcing.jpg",
-    "alt": "Following up on one missing piece"
+    "alt": "Following up on one missing piece",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Set the channels, support hours, approved replies and connections to order and tracking systems. Document when an agent can answer or must escalate.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Tie customer updates to order and line-item references, and keep warehouse and payment states separate. That helps the next owner confirm what has happened before replying."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return a ticket record with evidence, communication and the team responsible for the next action.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A customer reports a delivered order is missing. Verify the order and scan, capture the inquiry and follow the merchant's separate missing-delivery rules.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "ecommerce-returns-and-exchanges-support": {
     "title": "Returns and Exchanges Customer Support Outsourcing",
@@ -53,7 +149,39 @@
     "deliverable": "A returns decision tree, exchange status register and interaction QA checklist.",
     "owner": "The merchant owns credits, returns, rewards exceptions and shipment commitments. Agents record the policy and evidence used on the call.",
     "photo": "/confirmed-services/ecommerce-returns-and-exchanges-support.jpg",
-    "alt": "Receiving the first work item of a shift"
+    "alt": "Receiving the first work item of a shift",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Define how customers request a return, which reference fields the warehouse needs and who decides exceptions. Track received goods separately from financial resolution.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Tie customer updates to order and line-item references, and keep warehouse and payment states separate. That helps the next owner confirm what has happened before replying."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return the return or exchange case with order line, item state, authorization and outstanding actions.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A shopper requests a size change with a replacement item out of stock. Record the preferred choice and get an approved resolution before making a promise.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "shopify-store-customer-support": {
     "title": "Shopify Customer Service Outsourcing for DTC Brands",
@@ -67,7 +195,39 @@
     "deliverable": "A Shopify launch-day queue plan, knowledge base excerpt and branded contact script.",
     "owner": "The merchant owns credits, returns, rewards exceptions and shipment commitments. Agents record the policy and evidence used on the call.",
     "photo": "/confirmed-services/shopify-store-customer-support.jpg",
-    "alt": "One person reviewing a routine correction"
+    "alt": "One person reviewing a routine correction",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Confirm access to the correct Shopify store, ticket tool and approved order actions. Give agents the merchant's playbook for fulfillment, delays and customer verification.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Tie customer updates to order and line-item references, and keep warehouse and payment states separate. That helps the next owner confirm what has happened before replying."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return a conversation tied to the Shopify order timeline and any delegated follow-up.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "The customer wants an address edit after a label is printed. Record the request and check fulfillment ownership before changing either system.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "bilingual-english-spanish-support": {
     "title": "Bilingual English and Spanish Customer Support",
@@ -81,7 +241,39 @@
     "deliverable": "English and Spanish scripts and a shared QA scorecard scoped to approved hours.",
     "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
     "photo": "/confirmed-services/bilingual-english-spanish-support.jpg",
-    "alt": "Sorting completed and outstanding work"
+    "alt": "Sorting completed and outstanding work",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Review English and Spanish scripts together, including names, product terms and escalation cues. Identify which queues and hours can offer bilingual coverage.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Agree on which metrics belong to service reporting and which case fields belong in individual tickets. Consistent dispositions make repeated problems easier to identify without exposing customer records broadly."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Maintain language preference, issue disposition and customer-ready follow-up approved in the correct language.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A caller moves from English to Spanish mid-call and asks a policy question. Record the preferred language and transfer the full context if a specialist is needed.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "multilingual-customer-support-outsourcing": {
     "title": "Multilingual Customer Support Services",
@@ -95,7 +287,39 @@
     "deliverable": "A language coverage matrix, fallback routing map and sample language QA form.",
     "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
     "photo": "/confirmed-services/multilingual-customer-support-outsourcing.jpg",
-    "alt": "The person responsible taking a call"
+    "alt": "The person responsible taking a call",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Document supported languages by channel and shift, approved terminology and fallback routing. Establish where translations and localized replies receive review.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Agree on which metrics belong to service reporting and which case fields belong in individual tickets. Consistent dispositions make repeated problems easier to identify without exposing customer records broadly."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return request language, contact status, chosen escalation and any wording the local owner needs to approve.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A chat arrives in a language with no available representative. Give the approved callback or transfer option and preserve the original request.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "b2b-appointment-setting": {
     "title": "B2B Appointment Setting Services",
@@ -109,7 +333,39 @@
     "deliverable": "A qualified meeting intake, assignment rule and no-show disposition report.",
     "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
     "photo": "/confirmed-services/b2b-appointment-setting.jpg",
-    "alt": "Someone retrieving an item from its normal storage"
+    "alt": "Someone retrieving an item from its normal storage",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Document account eligibility, target buyer roles, qualifying need, territory and accepted booking types. Keep permissions and suppression checks with the campaign setup.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Use a campaign-specific audience and approved disposition definitions. Preserve requests to stop contact and verify the next step with the campaign owner when eligibility is uncertain."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Deliver the verified appointment, context, contact history and assigned salesperson in the approved system.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A gatekeeper suggests a different decision-maker. Confirm role and relevance before creating a booking or assigning the record for follow-up.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "outbound-sales-lead-generation-calls": {
     "title": "Outbound Lead Generation Calling for Sales Pipeline",
@@ -123,7 +379,39 @@
     "deliverable": "A pilot call plan, redacted dispositions and a quality review tied to qualification criteria.",
     "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
     "photo": "/confirmed-services/outbound-sales-lead-generation-calls.jpg",
-    "alt": "Checking a discrepancy against a second source"
+    "alt": "Checking a discrepancy against a second source",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Set a permissioned list, approved call language, buyer profiles and outcome categories. Define how interest is separated from sales-ready qualification.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Use a campaign-specific audience and approved disposition definitions. Preserve requests to stop contact and verify the next step with the campaign owner when eligibility is uncertain."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return call outcomes, verified qualification fields and follow-up permissions with source timestamps.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A caller reaches the right company but the wrong role. Confirm a permitted next step and retain what was learned instead of labeling the contact as qualified.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "tsr-compliant-outbound-calling": {
     "title": "Outbound calling policy and quality controls",
@@ -137,7 +425,39 @@
     "deliverable": "A reviewed script, suppression workflow and outbound QA review template.",
     "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
     "photo": "/confirmed-services/tsr-compliant-outbound-calling.jpg",
-    "alt": "A brief question between two colleagues"
+    "alt": "A brief question between two colleagues",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Use the campaign owner's approved audience, contact hours, suppression rules, scripts and recordkeeping instructions. Confirm which cases require compliance review.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Use a campaign-specific audience and approved disposition definitions. Preserve requests to stop contact and verify the next step with the campaign owner when eligibility is uncertain."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Keep approved call settings, dispositions and review records. The client's qualified compliance owner determines applicable rules and authorizes the campaign.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "An account disputes that it should be contacted. Record the request immediately and send it to the authorized owner using the approved suppression process.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "proactive-customer-notification-calls": {
     "title": "Proactive Service Alert and Payment Reminder Calls",
@@ -151,7 +471,39 @@
     "deliverable": "A notification script and attempts report with callback, consent and exception outcomes.",
     "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
     "photo": "/confirmed-services/proactive-customer-notification-calls.jpg",
-    "alt": "An informal walk-through in the working space"
+    "alt": "An informal walk-through in the working space",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Set the source event, approved recipient selection, contact language and allowed status details. Keep unsuccessful attempts separate from confirmed notifications.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Use a campaign-specific audience and approved disposition definitions. Preserve requests to stop contact and verify the next step with the campaign owner when eligibility is uncertain."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return contact result, message version, timestamp and any follow-up requested by the recipient.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A service delay changes after the first outbound queue is built. Replace the draft message with the approved version and retain which recipients were already reached.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "customer-data-verification-service": {
     "title": "Customer Data Verification Call Services",
@@ -165,7 +517,39 @@
     "deliverable": "An approved verification script and a report separating confirmed, corrected and unresolved details.",
     "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
     "photo": "/confirmed-services/customer-data-verification-service.jpg",
-    "alt": "Preparing an item for handoff"
+    "alt": "Preparing an item for handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Agree which fields need confirmation, the approved verification procedure and what to do when a caller declines. Keep sensitive fields inside the customer's authorized system.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Agree on which metrics belong to service reporting and which case fields belong in individual tickets. Consistent dispositions make repeated problems easier to identify without exposing customer records broadly."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return field status and verification time with a reason and next owner for unresolved entries.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A name matches but the account details differ. Record that verification remains unresolved and route the case before updating the record.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "inactive-account-reactivation": {
     "title": "Inactive Customer Re-Engagement Calling",
@@ -179,7 +563,39 @@
     "deliverable": "A reactivation call guide and response report with prior account notes and owner handoff.",
     "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
     "photo": "/refresh-20261112/7682339.webp",
-    "alt": "Customer contact staff working at their desks"
+    "alt": "Customer contact staff working at their desks",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Define what inactive means, eligible segments, available offers and suppression rules. Check for unresolved service records before outreach.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Use a campaign-specific audience and approved disposition definitions. Preserve requests to stop contact and verify the next step with the campaign owner when eligibility is uncertain."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return verified contact disposition, reason for inactivity if supplied, and approved next action.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A previously inactive account asks about a balance in dispute. Pause the reactivation conversation and send the issue to the account owner.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "win-back-campaign-design": {
     "title": "Custom Win-Back Campaign Design",
@@ -193,7 +609,39 @@
     "deliverable": "A win-back plan with eligibility, approved messages, opt-outs and outcome definitions.",
     "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
     "photo": "/refresh-20261112/7709185.webp",
-    "alt": "Customer contact staff working at their desks"
+    "alt": "Customer contact staff working at their desks",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Use former-customer segments, departure reasons, approved incentive boundaries and allowable communication channels. Design the tracking fields before selecting outreach.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Use a campaign-specific audience and approved disposition definitions. Preserve requests to stop contact and verify the next step with the campaign owner when eligibility is uncertain."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Provide segment hypotheses, approved messaging, exclusion rules and a measurement plan for review.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A former customer left over an unresolved support issue. Address routing of that issue separately from any returning-customer offer.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "after-hours-logistics-support": {
     "title": "After Hours Support for Logistics Industry",
@@ -256,7 +704,39 @@
     "deliverable": "A first-notice intake guide, incident receipt and routing record for licensed staff.",
     "owner": "The scheduling or fulfillment owner sets capacity, required fields and escalation rules. The call team follows approved hours and scripts.",
     "photo": "/refresh-20261112/8101448.webp",
-    "alt": "Customer contact staff working at their desks"
+    "alt": "Customer contact staff working at their desks",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Use the insurer's approved intake script, referral categories and secure record fields. Confirm who receives time-sensitive messages and what can be disclosed.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "List the common reasons customers contact the line and which details the team can verify during the interaction. Use a different route for callbacks that require a specialist."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return a time-stamped intake packet and accepted handoff. Licensed or authorized staff own coverage and claims decisions.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A caller asks whether a loss is covered. Collect the allowed facts and route the coverage question to the designated claims professional.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "financial-services-call-center-outsourcing": {
     "title": "Financial Services and Lender Servicing Call Center Outsourcing",
@@ -270,7 +750,39 @@
     "deliverable": "Approved account-support scripts and a disposition report with protected escalation fields.",
     "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
     "photo": "/refresh-20261112/8204358.webp",
-    "alt": "Customer contact staff working at their desks"
+    "alt": "Customer contact staff working at their desks",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Agree on administrative call types, approved verification and scripts, restricted disclosures and supervisor routing. Set ordinary status inquiries apart from disputes or changes.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Agree on which metrics belong to service reporting and which case fields belong in individual tickets. Consistent dispositions make repeated problems easier to identify without exposing customer records broadly."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return a concise case record and assigned escalation. The authorized institution controls account decisions and financial actions.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A caller requests a transfer after failing the approved verification. Record the reason and route under the existing procedure without exposing account details.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "live-chat-support-outsourcing-services": {
     "title": "Live Chat Support Outsourcing for Omnichannel Customer Care",
@@ -284,7 +796,39 @@
     "deliverable": "A chat workflow with response templates, QA scorecard and queue service report.",
     "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
     "photo": "/refresh-20261112/8204360.webp",
-    "alt": "Customer contact staff working at their desks"
+    "alt": "Customer contact staff working at their desks",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Agree chat hours, queue staffing rules, approved macros and verification triggers. Specify what context accompanies an escalation into a ticket or specialist queue.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Agree on which metrics belong to service reporting and which case fields belong in individual tickets. Consistent dispositions make repeated problems easier to identify without exposing customer records broadly."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Deliver chat closure or transfer with a useful summary, resolution state and current owner.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A customer repeats an issue after a chat disconnects. Identify the earlier ticket and carry facts forward so the customer can resume the conversation.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "help-desk-support-outsourcing": {
     "title": "Outsourced Help Desk and Technical Support",
@@ -298,7 +842,39 @@
     "deliverable": "A triage runbook and ticket report with category, escalation owner and open incidents.",
     "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
     "photo": "/refresh-20261112/8204396.webp",
-    "alt": "Customer contact staff working at their desks"
+    "alt": "Customer contact staff working at their desks",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Agree supported products, ticket fields and severity criteria. Collect approved troubleshooting steps and define when a system owner receives a case.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Agree on which metrics belong to service reporting and which case fields belong in individual tickets. Consistent dispositions make repeated problems easier to identify without exposing customer records broadly."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return ticket history, tried steps, reproduction context and an assigned owner for anything unresolved.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "Several callers report the same login error after a known update. Link the affected tickets and route an incident summary while keeping individual follow-ups tracked.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "loyalty-and-account-help-support": {
     "title": "Loyalty Program and Customer Account Support Outsourcing",
@@ -312,7 +888,39 @@
     "deliverable": "A loyalty support decision guide and an account issue register.",
     "owner": "The merchant owns credits, returns, rewards exceptions and shipment commitments. Agents record the policy and evidence used on the call.",
     "photo": "/refresh-20261112/8867275-20261114.webp",
-    "alt": "Customer contact staff working at their desks"
+    "alt": "Customer contact staff working at their desks",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Use the approved program terms, identity checks and account event history. Agree on how to route point corrections, merges and policy exceptions.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Tie customer updates to order and line-item references, and keep warehouse and payment states separate. That helps the next owner confirm what has happened before replying."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Document the inquiry, account evidence and response or assigned next action.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "A customer reports missing points on an order that was partly refunded. Confirm the approved activity record and ask the program owner to rule on the balance.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "decision-maker-outreach": {
     "title": "Decision-Maker Appointment Scheduling",
@@ -375,7 +983,39 @@
     "deliverable": "An SDR conversation guide, review scorecard and next-action report.",
     "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
     "photo": "/refresh-20261112/8867471.webp",
-    "alt": "Customer contact staff working at their desks"
+    "alt": "Customer contact staff working at their desks",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "Set the buyer profile, allowed outreach cadence, discovery fields and sales acceptance checks. Keep CRM ownership and territory rules explicit.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Use a campaign-specific audience and approved disposition definitions. Preserve requests to stop contact and verify the next step with the campaign owner when eligibility is uncertain."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Return prospective account context, contact history and a scheduled or assigned next step.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "An interested buyer requests a later meeting with a different department. Record the reason for the timing and route it to the correct rep for confirmation.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   },
   "outsourced-sales-support": {
     "title": "Outsourced Sales Support and Lead Generation",
@@ -389,6 +1029,38 @@
     "deliverable": "A sales support queue linking contact attempts, qualification and accepted handoffs.",
     "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
     "photo": "/refresh-20261112/bacolod-team.png",
-    "alt": "Customer contact staff working at their desks"
+    "alt": "Customer contact staff working at their desks",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Plan the first queue and its routing rules",
+          "paragraphs": [
+            "List the tasks the sales team will delegate, such as CRM updates, queue follow-up or scheduling. Agree what requires an account owner's approval.",
+            "Choose a small group of recent cases for onboarding. Write out what an agent should confirm, which records to consult and where to send each exception. Test the route for an inquiry the team can resolve in the first interaction and for one that depends on a person outside the queue.",
+            "Use a campaign-specific audience and approved disposition definitions. Preserve requests to stop contact and verify the next step with the campaign owner when eligibility is uncertain."
+          ]
+        },
+        {
+          "heading": "Make every handoff usable",
+          "paragraphs": [
+            "Deliver a reviewable sales queue with task status, evidence and owner for each open decision.",
+            "A receiving team needs more than the case title. Tag the source conversation, what was verified, the action already taken and the specific next decision. Keep any promised callback and time zone attached. Track aged items separately so a busy queue can still identify calls waiting for a response."
+          ]
+        },
+        {
+          "heading": "Handle calls with conflicting or missing information",
+          "paragraphs": [
+            "An opportunity is marked won in a spreadsheet but the contract is still being reviewed. Flag the mismatch and keep the CRM status pending verification.",
+            "Give the agent a clear status to use when something cannot be decided during the contact. The case should remain visible and assigned until the responsible person accepts the escalation. The customer can then receive an approved update based on current evidence, with the earlier conversation still easy to follow."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we review before agents take live contacts?",
+          "answer": "Review the approved response guide, system access, verification rules and contact ownership with a sample of routine calls and real escalations from the intended queue."
+        }
+      ]
+    }
   }
 }
