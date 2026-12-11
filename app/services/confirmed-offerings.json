@@ -207,7 +207,42 @@
     "deliverable": "A shift handoff and after-hours escalation register with dispatch owners.",
     "owner": "The service owner approves queues and permissions. Claims, financial decisions and technical incidents stay with authorized specialists.",
     "photo": "/refresh-20261112/7709224-20261114.webp",
-    "alt": "Customer contact staff working at their desks"
+    "alt": "Customer contact staff working at their desks",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Map the lanes that continue after the daytime team signs off",
+          "paragraphs": [
+            "Define covered hours, time zones, and the types of calls in scope. Give agents an approved logistics glossary, a shipment lookup, and escalation contacts by issue type. Plan separately for routine status requests, driver or warehouse messages, and events that need a dispatcher or on-call manager.",
+            "Decide what agents may say when tracking evidence is incomplete. The script should identify which data to verify, how to document an unresolved shipment, and when to page the primary or backup contact. Give staff the correct way to route emergency situations under the client’s written procedures."
+          ]
+        },
+        {
+          "heading": "Capture the issue and confirm who accepts it",
+          "paragraphs": [
+            "Record the shipment identifier, affected leg or site, source timestamps, caller contact route, approved priority, and requested next step in one ticket. Distinguish scheduled milestones from confirmed movement. Recheck the source before promising an update and record every attempted escalation.",
+            "For a handoff to an on-call owner, keep the failure to reach the owner visible and follow the authorized backup route. Separate items handled under script from items still waiting on a dispatcher or warehouse. At shift close, the inbound team can take over open items with the last source, promised callback, and current owner already recorded."
+          ]
+        },
+        {
+          "heading": "Example of a missed appointment with conflicting updates",
+          "paragraphs": [
+            "A driver reports that a dock appointment was missed. The tracking feed still lists the order as on time. The agent links the driver’s report to the actual shipment and appointment, preserves both timestamps, and sends the discrepancy to the designated dispatch lead. The ticket records who has acknowledged it and what the caller has been told.",
+            "The morning packet can include call dispositions, unresolved shipment exceptions, action deadlines, and any changes the client made after escalation. Review repeat issues by source and handoff state so the coverage plan can be adjusted on evidence."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the agent change a route or promise a new delivery time?",
+          "answer": "The agent uses approved information and the client’s authority matrix. Dispatch and the authorized operations owner decide routing and any commitments outside the script."
+        },
+        {
+          "question": "What information should a morning handoff contain?",
+          "answer": "Include shipment reference, event and source timestamps, latest status, caller update, escalation history, and the owner and due time of each remaining action."
+        }
+      ]
+    }
   },
   "insurance-claims-intake-call-center-services": {
     "title": "Outsourced Insurance Claims Intake Call Center",
@@ -291,7 +326,42 @@
     "deliverable": "A role-qualified appointment register with source, permission and handoff notes.",
     "owner": "Your campaign owner and compliance reviewer approve callable audiences, jurisdictions, scripts, consent, recording rules and opt-out handling.",
     "photo": "/refresh-20261112/8867429.webp",
-    "alt": "Customer contact staff working at their desks"
+    "alt": "Customer contact staff working at their desks",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define which decision the call should uncover",
+          "paragraphs": [
+            "Give callers an approved account profile and a specific reason to contact each segment. Explain whether the relevant person owns the budget, runs the operating team, or recommends vendors. A job title can guide research, but the purpose of the call is to confirm responsibility using approved questions and the contact’s own statements.",
+            "Provide the list source, available contact preferences, calling hours, and the rules for stopping contact. Let the sales owner decide which audience and scripts are released. Prepare approved responses for transfers, declines, requests for written information, and prospects who would like another colleague involved."
+          ]
+        },
+        {
+          "heading": "Make each outcome useful to the account owner",
+          "paragraphs": [
+            "Separate wrong contact, referral, confirmed responsibility, interest, scheduled appointment, and accepted handoff. Record the actual question or need, the decision stage they describe, and the next agreed action. Quote only the terms the client has authorized and route pricing, policy, or negotiation questions to the sales team.",
+            "Review appointment records against the approved criteria rather than inferring fit from seniority. Track incorrect department or contact information separately from a decision to decline. This gives the owner evidence they can use to refine the list and coaching without conflating those outcomes."
+          ]
+        },
+        {
+          "heading": "Example of a referral with unclear ownership",
+          "paragraphs": [
+            "An operations director says a procurement manager handles initial review, while the operations team evaluates requirements. The caller confirms whether an introduction is welcome and records the two roles. The owner receives the stated buying process and the approved next contact. Keep the account as referred until the receiving team accepts it under the defined rule.",
+            "The handoff includes the record source, stated role, qualification evidence, disposition, time of next contact, and a named account owner. A supervisor can sample the notes against the original brief and the current script, then record any changes approved by the sales lead."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "When does a call become a qualified appointment?",
+          "answer": "The sales owner sets the required fit, relevant attendee, stated purpose, and booking criteria. Schedule within the approved rules and mark missing evidence for review."
+        },
+        {
+          "question": "Can a caller follow a referral immediately?",
+          "answer": "Follow the client’s contact rules and source requirements for the new person. Record the referral and route any unclear permission or ownership to the campaign lead."
+        }
+      ]
+    }
   },
   "sdr-outsourcing": {
     "title": "Managed SDR Team with Performance Coaching",
