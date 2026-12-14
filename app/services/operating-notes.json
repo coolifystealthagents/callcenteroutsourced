@@ -1,0 +1,119 @@
+{
+  "collections-reminder-calls": {
+    "heading": "Handle a callback when the account is under review",
+    "paragraphs": [
+      "A caller asks for a reminder about the latest balance, but the account has a dispute flag. Follow the approved verification and script steps, capture the callback request, and send the review owner the reference and callback window.",
+      "Keep the dispute separate from the routine reminder disposition. The authorized account team decides what follow-up is appropriate and confirms the next action. Supervisors can review the handoff without replaying an entire conversation."
+    ],
+    "question": "What goes in a reminder call record?",
+    "answer": "Use the agreed disposition, permitted contact details, requested next step, and designated owner. Record sensitive information only as the client’s process allows."
+  },
+  "customer-support": {
+    "heading": "Carry an unresolved case across a shift handoff",
+    "paragraphs": [
+      "A customer reports the same issue after a previous agent promised an update. Confirm the existing case, review what the customer was told, and record any new evidence where the next agent can find it.",
+      "The shift handoff identifies what remains open, who owns it, and when the next update is due. If an exception needs client approval, send a concise case summary and update the customer using the approved language."
+    ],
+    "question": "When can a case be closed?",
+    "answer": "Apply the client’s closing criteria once the resolution or other final disposition is documented and the required follow-up is complete."
+  },
+  "customer-win-back-support": {
+    "heading": "Capture why a former customer would reconsider",
+    "paragraphs": [
+      "A past customer says delivery timing was the reason for leaving and asks whether anything has changed. Record the stated reason and current need, check which offers and statements are approved, and route requests for an exception to the account owner.",
+      "Report outcomes by disposition and retain short notes on recurring objections. If someone requests a follow-up, capture the permitted time and channel. The program owner reviews the response patterns and decides whether to revise the offer or script."
+    ],
+    "question": "How is a declined call handled?",
+    "answer": "Record the result and apply the caller’s preference or suppression request through the client’s designated process."
+  },
+  "dispatch-coordination": {
+    "heading": "Keep the customer and field team aligned when a visit slips",
+    "paragraphs": [
+      "A technician’s prior appointment runs long and a customer asks for an updated arrival window. Check the dispatch board and contact the assigned field lead to confirm a usable estimate. Update the customer through the agreed channel once the window is confirmed.",
+      "Record the previous and revised windows, who confirmed them, and any access instructions the dispatcher needs. If the visit moves again or a priority conflict arises, give the dispatch owner the affected jobs and choices to review."
+    ],
+    "question": "Who changes the assignment?",
+    "answer": "The authorized dispatcher decides on reassignment using the current schedule and constraints. Support can prepare the options and communicate the approved change."
+  },
+  "inbound-call-handling": {
+    "heading": "Send a transferred caller with the context intact",
+    "paragraphs": [
+      "A caller has a billing question and reports a service interruption during the same call. Confirm which queue owns each issue, gather the required identifiers under the script, and summarize the primary reason for the first transfer.",
+      "Record both topics and any commitments in the call log. If the second issue needs another team, create the appropriate follow-up with its owner and due time. Review transfer destinations and repeat calls together when looking for routing gaps."
+    ],
+    "question": "What happens if a receiving queue is unavailable?",
+    "answer": "Use its approved overflow or callback path and give the caller the expected next step permitted by the script."
+  },
+  "omnichannel-customer-support": {
+    "heading": "Connect a reply in one channel to a promise in another",
+    "paragraphs": [
+      "A customer sends a web form, calls later, and receives a reply by email. Use the approved matching information to link the interactions. Review the current case owner and the last promise before sending another response.",
+      "Carry the next action across channels in one timeline, including where the next reply should go. Supervisors can sample these cases for consistent answers, duplicated outreach, and missed commitments."
+    ],
+    "question": "When should two threads stay separate?",
+    "answer": "Keep separate case records when they concern different issues that need distinct owners or service timelines. Link them for context where the policy allows."
+  },
+  "operations-support": {
+    "heading": "Turn a recurring queue exception into a team action",
+    "paragraphs": [
+      "Three shifts report the same missing field when escalating a ticket. Collect a small sample, identify where the handoff goes incomplete, and document the effect on routing. Share a proposed checklist adjustment with the queue owner.",
+      "The weekly review includes the affected cases, the owner’s decision, and a date to resample after the change. Once the supervisor approves the procedure, update the playbook and the handoff materials together so shifts see the same instructions."
+    ],
+    "question": "What should a recurring-exception log contain?",
+    "answer": "Include the affected process, examples, the assigned owner, and dates for the decision and follow-up check."
+  },
+  "order-management-support": {
+    "heading": "Check all shipments before answering where an order is",
+    "paragraphs": [
+      "One order has two parcels and the customer received only one. Verify the item-to-shipment mapping, carrier events, and current status for each package. Record any mismatch between the store system and the tracking record for the fulfillment owner.",
+      "Give the customer the approved update and time of the next check. Keep the original order, parcels, and case linked so an agent can follow the whole request. An exception such as replacement approval remains with the authorized owner."
+    ],
+    "question": "How are address-change requests handled?",
+    "answer": "Check the shipment state and approved change window, then route any case outside the routine procedure to the fulfillment owner."
+  },
+  "outbound-appointment-setting": {
+    "heading": "Confirm who needs to attend before booking the slot",
+    "paragraphs": [
+      "A contact accepts a meeting but mentions that someone else must join. Capture the meeting purpose and needed roles, check the permitted calendar window, and confirm the time zone before issuing an invitation.",
+      "Record whether attendance has been confirmed and what information the sales or service owner needs beforehand. For a reschedule, update the original event, record the reason, and check that the old reminder has been cleared."
+    ],
+    "question": "What should a booking note include?",
+    "answer": "Use the contact’s approved details, agreed date and time, reason for the meeting, and any question the receiving owner needs to prepare for."
+  },
+  "reporting-and-qa": {
+    "heading": "Calibrate a disputed score before it changes a coaching plan",
+    "paragraphs": [
+      "Two reviewers score the same call differently on whether the agent verified the customer. Compare the exact rubric line and the relevant part of the interaction. Record the interpretation the supervisor confirms and who approved it.",
+      "Keep the original scores and the agreed result together. Update the calibration examples after approval and resample a small set of calls under the clarified rule. Report any remaining disagreements separately so they can be resolved consistently."
+    ],
+    "question": "How are examples shared with coaches?",
+    "answer": "Use the approved storage and access controls, with an excerpt or reference that illustrates the behavior tied to the rubric."
+  },
+  "survey-and-feedback-calls": {
+    "heading": "Record feedback that falls outside the survey scale",
+    "paragraphs": [
+      "A respondent gives a rating and then describes a delivery issue the survey does not categorize. Keep the rating as given, record the comment under the approved guidance, and flag the service issue through the client’s escalation route if required.",
+      "The summary distinguishes response data from follow-up cases. Include the survey version and fielding period so the program owner can compare similar results. Use permitted excerpts and remove identifying information where required by the reporting process."
+    ],
+    "question": "How do you report partial responses?",
+    "answer": "Retain each answered field and give incomplete interviews the agreed disposition. Report the base for each question so comparisons are interpretable."
+  },
+  "tier-one-technical-support": {
+    "heading": "Escalate an intermittent issue with a reproducible record",
+    "paragraphs": [
+      "A user reports that an approved app fails only after changing networks. Capture the affected screen, timestamp, environment, and permitted diagnostic results. Walk through the client’s approved first-line checks and record the state after each relevant step.",
+      "Give the specialist the case reference, observed behavior, frequency, and any known workaround approved for the user. Keep the ticket open with the next update owner and time. This lets the specialist pick up the investigation where the first agent left it."
+    ],
+    "question": "What information stays out of the ticket?",
+    "answer": "Follow the support policy for passwords, tokens, and other restricted details. Record a safe summary and use the approved path for any required diagnostics."
+  },
+  "workforce-reporting-support": {
+    "heading": "Explain a staffing variance against actual demand",
+    "paragraphs": [
+      "A shift misses its coverage target while total hours appear on plan. Compare staffed time and demand by interval, then check documented absences, meeting time, and schedule swaps. Show which intervals account for the difference and where a source entry is still unverified.",
+      "Provide the dated schedule and actuals with a short variance note. The workforce lead validates the cause and approves staffing changes. Record decisions and review the next comparable period to see if the change addressed the interval that slipped."
+    ],
+    "question": "How are late attendance corrections treated?",
+    "answer": "Mark the affected report period and revise the variance through the approved process. Keep the original and updated figures available to the reviewer."
+  }
+}
