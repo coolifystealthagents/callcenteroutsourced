@@ -4,6 +4,7 @@ import {notFound} from 'next/navigation';
 import {Header,Footer,JsonLd} from '../../components';
 import {blogPosts,site,type BlogPost} from '../../data';
 import {EditorialShell,type EditorialSidebarLink,type EditorialTocItem} from '../../EditorialShell';
+import {OwnerBlogPost} from '../../blog-owner-post';
 
 const base=`https://${site.domain.toLowerCase()}`;
 const defaultPlanningLinks:readonly EditorialSidebarLink[]=[
@@ -198,6 +199,8 @@ export default async function Post({params}:{params:Promise<{slug:string}>}){
     {'@context':'https://schema.org','@type':'FAQPage',mainEntity:post.faqs?.map(faq=>({'@type':'Question',name:faq.question,acceptedAnswer:{'@type':'Answer',text:faq.answer}}))},
     {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:base},{'@type':'ListItem',position:2,name:'Blog',item:`${base}/blog`},{'@type':'ListItem',position:3,name:post.title,item:url}]},
     ]:[])];
+  if(!rich && post.template==='owner-blog')return <><Header/><main>{schemas.map((schema,index)=><JsonLd data={schema} key={index}/>)}<meta property="article:published_time" content={post.published}/><OwnerBlogPost post={post}/></main><Footer/></>;
+  if(post.template==='owner-blog')return <><Header hideCommercial={rich}/><main>{schemas.map((schema,index)=><JsonLd data={schema} key={index}/>)}<meta property="article:published_time" content={post.published}/><OwnerBlogPost post={post}/></main><Footer hideCommercial={rich}/></>;
   if(!rich)return <><Header/><main>{schemas.map((schema,index)=><JsonLd data={schema} key={index}/>)}<meta property="article:published_time" content={post.published}/><PlainPost post={post}/></main><Footer/></>;
   return <><Header hideCommercial={rich}/><main>{schemas.map((schema,index)=><JsonLd data={schema} key={index}/>)}<meta property="article:published_time" content={post.published}/><RichPost post={post}/></main><Footer hideCommercial={rich}/></>;
 }

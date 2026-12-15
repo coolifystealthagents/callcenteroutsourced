@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-center-outsourcing.before.md",
+  "before_sha256": "8b4c30a4bd63627f408aa2917e168f35ef3b7ab3e9949b03ced2a0ed5f38b0af",
+  "audit_path": "publishing/humanizer/call-center-outsourcing.audit.md",
+  "final_sha256": "29fa804ba59e9cb1893a33057cee80162a03cf377c74dc8a12d1a9691005d2f4",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Call Center Outsourcing",
+    "What Is Call Center Outsourcing?",
+    "Pros and Cons of Outsourcing Call Center Services",
+    "Business Benefits of US-Based Call Center Outsourcing",
+    "Key Considerations When Choosing an Outsourcing Partner",
+    "Common Misconceptions About Call Center Outsourcing",
+    "Conclusion and Best Practices",
+    "Frequently Asked Questions",
+    "How much does call center outsourcing cost?",
+    "How do you control quality with an outsourced team?",
+    "How do you protect customer data with an outsourced call center?",
+    "Is US-based call center outsourcing better than offshore?",
+    "Does outsourcing remove my company's responsibility?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
