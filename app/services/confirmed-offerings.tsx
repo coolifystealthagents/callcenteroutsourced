@@ -1,4 +1,4 @@
-import { ServiceReviewExample, ServiceReviewQuestion } from "./ServiceReview";
+import { ServiceDetail, type ServiceContent } from "../inner-pages";
 import Image from 'next/image';
 import Link from 'next/link';
 import data from './confirmed-offerings.json';
@@ -57,52 +57,67 @@ export function ConfirmedDirectory() {
   </section>;
 }
 
-export function ConfirmedOffering({ offering, slug }: { offering: Offering; slug: string }) {
-  return <article className="confirmed-offering">
-    <header className="confirmed-hero">
-      <div>
-        <Link href="/services#additional-services">All services</Link>
-        <h1>{offering.editorial?.heading ?? offering.title}</h1><p>{offering.deliverable}</p>
-        <Link className="confirmed-action" href="/contact-us">Discuss this workflow</Link>
-      </div>
-      <figure><Image src={offering.photo} alt={offering.alt} fill priority sizes="(max-width: 800px) 90vw, 46vw" /></figure>
-    </header>
-    <nav aria-label="On this page" className="confirmed-jumps"><a href="#offering-scope">Scope</a><a href="#offering-example">Example</a><a href="#offering-handoff">Handoff</a><a href="#offering-faq">FAQ</a></nav>
-    <section id="offering-scope" className="confirmed-band">
-      <h2>Work within the agreed scope</h2>
-      <ol>{offering.workflow.map((step) => <li key={step}>{step}</li>)}</ol>
-      {offering.editorial?.sections.slice(0, 2).map((section) => (
-        <div key={section.heading}>
-          <h3>{section.heading}</h3>
-          {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+function OfferingNotes({ sections }: { sections: NonNullable<Offering["editorial"]>["sections"] }) {
+  if (!sections.length) return null;
+
+  return (
+    <div className="ip-specialist-notes">
+      {sections.map(({ heading, paragraphs }) => (
+        <div key={heading}>
+          <h3>{heading}</h3>
+          {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
         </div>
       ))}
-    </section>
-    <section id="offering-example" className="confirmed-band confirmed-example">
-      <h2>How a real exception reaches the right owner</h2><p>{offering.example}</p>
-      <ServiceReviewExample slug={slug} />
-      {offering.editorial?.sections.slice(2).map((section) => (
-        <div key={section.heading}>
-          <h3>{section.heading}</h3>
-          {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-        </div>
-      ))}
-    </section>
-    <section id="offering-handoff" className="confirmed-band">
-      <h2>The handoff your team can review</h2><p>{offering.deliverable}</p><h3>Who owns the decision</h3><p>{offering.owner}</p>
-    </section>
-    <ScopeExample id={offering.editorial?.heading ?? offering.title}/><section id="offering-faq" className="confirmed-band confirmed-faq">
-      <h2>Questions before starting</h2>
-      <details><summary>What should be included in the first example?</summary><p>{offering.deliverable} Use fictional or redacted records when scoping the work.</p></details>
-      <details><summary>Where do exceptions go?</summary><p>{offering.owner}</p></details>
-      <ServiceReviewQuestion slug={slug} />
-      {offering.editorial?.questions.map(({ question, answer }) => (
-        <details key={question}><summary>{question}</summary><p>{answer}</p></details>
-      ))}
-    </section>
-    <footer className="confirmed-band confirmed-close">
-      <h2>Plan the first handoff</h2><p>Bring a representative task, its approved source and the name of the reviewer.</p><Link className="confirmed-action" href="/contact-us">Schedule a consultation</Link>
-    </footer>
-  </article>;
+    </div>
+  );
 }
+
+export function ConfirmedOffering({ offering, slug }: { offering: Offering; slug: string }) {
+  const editorial = offering.editorial;
+  const heading = editorial?.heading ?? offering.title;
+  const scope = editorial?.sections ?? [];
+  const cards = Object.entries(confirmedOfferings)
+    .filter(([otherSlug, other]) => otherSlug !== slug && other.group === offering.group)
+    .slice(0, 3)
+    .map(([otherSlug, other]) => ({
+      slug: otherSlug,
+      title: other.editorial?.heading ?? other.title,
+      description: other.deliverable,
+      image: other.photo,
+      alt: other.alt,
+    }));
+
+  const content: ServiceContent = {
+    slug,
+    audience: [],
+    problem: offering.deliverable,
+    inputs: ["Bring a representative task, its approved source and the name of the reviewer.", "Use fictional or redacted records when scoping the work."],
+    work: offering.workflow,
+    outputs: [offering.deliverable],
+    controls: ["Keep the approved source and review status visible in the handoff record."],
+    boundaries: [offering.owner],
+    scenarios: [offering.example],
+    workflow: [],
+    faqs: [
+      { question: "What should be included in the first example?", answer: `${offering.deliverable} Use fictional or redacted records when scoping the work.` },
+      { question: "Where do exceptions go?", answer: offering.owner },
+      ...(editorial?.questions ?? []),
+    ],
+  };
+
+  return (
+    <ServiceDetail
+      content={content}
+      specialist={{
+        hero: { slug, title: heading, description: offering.deliverable, image: offering.photo, alt: offering.alt },
+        related: cards,
+        handoff: offering.owner,
+        scopeNotes: <OfferingNotes sections={scope.slice(0, 2)} />,
+        exampleNotes: <OfferingNotes sections={scope.slice(2)} />,
+        beforeFaq: <ScopeExample id={heading} />,
+      }}
+    />
+  );
+}
+
 import ScopeExample from "./ScopeExample";

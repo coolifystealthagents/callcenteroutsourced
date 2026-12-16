@@ -7,3 +7,15 @@
 .call-handoff p { max-width: 68ch; line-height: 1.65; }
 .ip-wrap.call-faq { width: min(90%, 52rem); display: block; margin-inline: auto; }
 .call-faq h2 { text-align: center; }
+
+/* Specialist guides use the same editorial sections and spacing as the original services. */
+.ip-specialist [id^="offering-"] { scroll-margin-top: 7rem; }
+.ip-specialist-notes { max-width: 68ch; margin-block: 2rem 0; }
+.ip-specialist-notes p { line-height: 1.65; }
+.ip-specialist-notes h3 { margin-block: 1.5rem .5rem; }
+.ip-specialist .ip-service-heading h1 { font-size: clamp(2.125rem, 3.75vw, 3.75rem); overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .ip-page.ip-specialist .ip-service-heading h1 {
+    font-size: clamp(1.45rem, 7.2vw, 2.625rem);
+  }
+}
