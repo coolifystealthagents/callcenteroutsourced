@@ -35,7 +35,7 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
       url,
       type:'article',
       publishedTime:post.published,
-      images:(editorialCovers[post.slug] ?? post.heroImage)?[{url:new URL((editorialCovers[post.slug] ?? post.heroImage),base).toString(),alt:`${post.title} editorial illustration`}]:undefined,
+      images:post.heroImage?[{url:new URL(post.heroImage,base).toString(),alt:`${post.title} editorial illustration`}]:undefined,
     },
   };
 }
@@ -125,7 +125,7 @@ function RichPost({post}:{post:BlogPost}){
         <h1>{post.title}</h1>
         <p className="lead">{post.excerpt}</p>
         <div className="article-meta"><span>Published <time dateTime={post.published}>{displayDate(post.published)}</time></span><span>{post.minutes} minute read</span><span>Evidence checked</span></div>
-        {(editorialCovers[post.slug] ?? post.heroImage)&&<img className="article-hero-image" src={(editorialCovers[post.slug] ?? post.heroImage)} alt={`${post.title} editorial illustration`} width="1600" height="900" />}
+        {post.heroImage&&<img className="article-hero-image" src={post.heroImage} alt={`${post.title} editorial illustration`} width="1600" height="900" />}
       </div>
     </section>
     <article className="article-page" data-article-marker={post.slug}>
@@ -175,7 +175,7 @@ function PlainPost({post}:{post:BlogPost}){
   ];
   const sidebarLinks:readonly EditorialSidebarLink[]=post.related?.length?post.related:defaultPlanningLinks;
   return <article className="section"><div className="container article-shell editorial-container">
-    <p className="eyebrow">{site.brand} blog</p><h1>{post.title}</h1><p className="lead">{post.excerpt}</p>{(editorialCovers[post.slug] ?? post.heroImage)&&<img className="article-hero-image" src={(editorialCovers[post.slug] ?? post.heroImage)} alt="Outsourced call center operations scene" width="1600" height="900" />}
+    <p className="eyebrow">{site.brand} blog</p><h1>{post.title}</h1><p className="lead">{post.excerpt}</p>{post.heroImage&&<img className="article-hero-image" src={post.heroImage} alt="Outsourced call center operations scene" width="1600" height="900" />}
     <p className="article-meta">Published <time dateTime={post.published}>{displayDate(post.published)}</time></p>
     <EditorialShell tableOfContents={tableOfContents} sidebarLinks={sidebarLinks} sidebarHeading="Continue planning">
       <div>
@@ -204,11 +204,3 @@ export default async function Post({params}:{params:Promise<{slug:string}>}){
   if(!rich)return <><Header/><main>{schemas.map((schema,index)=><JsonLd data={schema} key={index}/>)}<meta property="article:published_time" content={post.published}/><PlainPost post={post}/></main><Footer/></>;
   return <><Header hideCommercial={rich}/><main>{schemas.map((schema,index)=><JsonLd data={schema} key={index}/>)}<meta property="article:published_time" content={post.published}/><RichPost post={post}/></main><Footer hideCommercial={rich}/></>;
 }
-
-const editorialCovers: Record<string,string> = {
-  "call-center-outsourcing-rfp-template": "/editorial-dec/blog/call-center-outsourcing-rfp-template.webp",
-  "call-recording-consent-outsourcing": "/editorial-dec/blog/call-recording-consent-outsourcing.webp",
-  "ecommerce-call-center-outsourcing": "/editorial-dec/blog/ecommerce-call-center-outsourcing.webp",
-  "multilingual-call-center-outsourcing": "/editorial-dec/blog/multilingual-call-center-outsourcing.webp",
-  "saas-customer-support-outsourcing": "/editorial-dec/blog/saas-customer-support-outsourcing.webp"
-};
