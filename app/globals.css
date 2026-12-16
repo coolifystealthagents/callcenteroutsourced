@@ -111,3 +111,11 @@ time{text-transform:none}
 .article-shell .card{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;margin:0}
 .article-shell .card>h2{margin-top:1.8em;margin-bottom:.65em}
 .article-shell .card>p{margin:0 0 1.15em;line-height:1.72}
+
+/* Leave the description available to screen readers. */
+html:root:has(link[rel="canonical"]:is([href$="callcenteroutsourced.com/"],[href$="callcenteroutsourced.com"])) body main figure.rf-hero-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="callcenteroutsourced.com/blog"]) body main figure.lx-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="callcenteroutsourced.com/research"]) body main figure.lx-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="callcenteroutsourced.com/services"]) body main figure.rf-hero-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
+html:root:has(link[rel="canonical"]:is([href$="callcenteroutsourced.com/"],[href$="callcenteroutsourced.com"])) body main figure.rf-hero-photo,
+html:root:has(link[rel="canonical"][href$="callcenteroutsourced.com/services"]) body main figure.rf-hero-photo{border-bottom:0!important;padding-bottom:0!important}
