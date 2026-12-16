@@ -1,0 +1,35 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-center-inbound-calls.before.md",
+  "before_sha256": "a4b84fa52402c0d079ddb0b288d03087e8a3b593c43c8443d27e9e6563ef8d52",
+  "audit_path": "publishing/humanizer/call-center-inbound-calls.audit.md",
+  "final_sha256": "33db8d547f032833e4868ad079bb8ffa2e9b77e384d81ce505f5743ccf2cb3d1",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Call Center Inbound Calls",
+    "What are inbound call centers?",
+    "How inbound calls move through a center",
+    "Inbound vs. outbound call centers",
+    "Managing inbound calls well",
+    "Common inbound call challenges and fixes",
+    "Tips to improve inbound call handling",
+    "When to hand off inbound calls to a partner",
+    "How to measure inbound calls",
+    "Frequently asked questions",
+    "What are inbound call centers and how do they operate?",
+    "What is the main difference between inbound and outbound calls?",
+    "How can a small team cut wait times?",
+    "Do scripts make calls sound fake?",
+    "How should a team handle an angry caller?",
+    "What should a call center report each week?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
