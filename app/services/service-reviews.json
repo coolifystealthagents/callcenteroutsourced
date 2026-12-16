@@ -1,0 +1,218 @@
+{
+  "after-hours-logistics-support": {
+    "heading": "Confirm the next action before the morning dispatch handoff",
+    "example": "A driver reports a closed receiving gate. The after-hours team records the load reference, arrival time, site instruction, and attempted contacts. The overnight lead routes the exception under the approved protocol and records who will check the next delivery window.",
+    "question": "What if no receiving contact answers overnight?",
+    "answer": "Use the dispatcher’s authorized fallback and leave the case open with the last confirmed event, the next check time, and the receiving team’s owner."
+  },
+  "answering-service-appointment-scheduling": {
+    "heading": "Keep a requested appointment visible while prerequisites are pending",
+    "example": "A caller requests a slot that needs a referral or an intake form. Record the authorized intake fields, leave the appointment in its agreed provisional state, and give the scheduler the missing item and the time the hold expires.",
+    "question": "When should the caller receive appointment confirmation?",
+    "answer": "Send confirmation after the scheduling owner’s required checks are met. Track an outstanding prerequisite separately from the available slot."
+  },
+  "b2b-appointment-setting": {
+    "heading": "Keep the agreed agenda with the confirmed invite",
+    "example": "A contact accepts a discussion about one operational problem and adds a colleague. Record the purpose in the approved handoff, confirm the additional attendee can see the invite, and give the sales owner the question that prompted the meeting.",
+    "question": "What makes an appointment ready to hand to sales?",
+    "answer": "Include the confirmed time and zone, invited contacts, agreed agenda, and any qualification points the team still needs to check."
+  },
+  "bilingual-english-spanish-support": {
+    "heading": "Review a response when the approved wording differs by language",
+    "example": "A customer switches to Spanish while asking about a policy with several exceptions. Record the language preference, use the approved terminology and disclosure for that queue, and give the bilingual reviewer both versions when a wording question remains.",
+    "question": "Can an agent adapt an unfamiliar policy term on the call?",
+    "answer": "Route unfamiliar terms to the bilingual lead and use the approved holding response. Update the shared glossary after the owner confirms the wording."
+  },
+  "collections-reminder-calls": {
+    "heading": "Route an unposted payment before a new reminder",
+    "example": "A customer says they paid earlier in the week, while the queue still shows an outstanding amount. Record the stated payment date and only the reference fields the account owner permits. Apply the approved pause rule and send the case to the account team for reconciliation.",
+    "question": "Who decides whether reminder calls resume?",
+    "answer": "The authorized account owner reviews the payment evidence and confirms the next contact status under the client’s procedure."
+  },
+  "customer-data-verification-service": {
+    "heading": "Keep a proposed correction separate from the active record",
+    "example": "A caller confirms the account name but gives a different mailing address. Record which fields were verified, the approved verification channel, and the date of the request. Stage the correction for the record owner before it is used in another system.",
+    "question": "What does the handoff show for unreachable contacts?",
+    "answer": "Use a separate unresolved status with the attempt dates and permitted next step. The reviewer can distinguish unanswered requests from verified updates."
+  },
+  "customer-support": {
+    "heading": "Make a split request easy for both owners to finish",
+    "example": "A customer asks about delivery and challenges a service charge in the same contact. Address the delivery question with verified information, assign the billing question with its source evidence, and record who will send the next combined update.",
+    "question": "How do agents track an answer that depends on another team?",
+    "answer": "Keep separate task states under the same case, with a named update owner and a due time the receiving team can see."
+  },
+  "customer-win-back-support": {
+    "heading": "Carry the original cancellation reason into the review",
+    "example": "A former customer asks if the earlier onboarding issue can be resolved before they consider returning. Record the stated concern and permitted follow-up, then route the feasibility question to the account owner before offering a return date or terms.",
+    "question": "What if the earlier issue is still open?",
+    "answer": "Give the account owner the previous case reference and current request. Record the invitation or follow-up only once the authorized owner confirms what can be offered."
+  },
+  "decision-maker-outreach": {
+    "heading": "Close a routing loop when the contact points to a different team",
+    "example": "A contact explains that procurement coordinates the evaluation although another department requested the project. Log the person’s role, referred team, and approved next contact path. Have sales review the ownership before an invitation is issued.",
+    "question": "How is a referral counted in campaign reporting?",
+    "answer": "Keep referrals separate from confirmed appointments and attach the source conversation to the updated account record."
+  },
+  "dispatch-coordination": {
+    "heading": "Protect an existing appointment during a proposed reassignment",
+    "example": "A field technician becomes unavailable while a replacement is already assigned nearby. Compare authorization, travel windows, and the customer’s confirmed slot. Keep the current booking and the proposed reassignment visible until the dispatch owner confirms the change.",
+    "question": "What should the receiving dispatcher be able to check?",
+    "answer": "Include the job ID, original appointment, proposed replacement, customer communication status, and the next promised update."
+  },
+  "ecommerce-customer-support-outsourcing": {
+    "heading": "Tie a product question to the right variant",
+    "example": "A shopper asks whether a replacement part fits an item with two similar versions. Confirm the product variant against the authorized listing or instruction. Send unclear compatibility to the store’s product owner with the listing and the requested part reference.",
+    "question": "What happens when the product documentation is incomplete?",
+    "answer": "Use the store’s approved response and give the product owner the exact variant and question so they can confirm the answer."
+  },
+  "ecommerce-returns-and-exchanges-support": {
+    "heading": "Keep exchange eligibility separate from stock availability",
+    "example": "A customer qualifies for an exchange but the requested size is unavailable. Record return eligibility and the current stock state separately, preserve the requested alternative, and route any substitute or refund decision to the authorized returns owner.",
+    "question": "Can the agent promise a substitute before stock is confirmed?",
+    "answer": "Use only approved replacement options and confirmed inventory. Record unavailable choices and the next update commitment."
+  },
+  "financial-services-call-center-outsourcing": {
+    "heading": "Document a disputed account item without changing the account",
+    "example": "A caller challenges a recent charge while asking about the next statement. Follow the approved identity and information rules, record the disputed item and case reference, and route the issue to authorized servicing staff. Keep servicing callbacks distinct from decisions about account treatment.",
+    "question": "Who can change account terms or resolve the dispute?",
+    "answer": "The authorized financial-services owner handles decisions. The call center records the customer’s request and follows the approved referral and communication process."
+  },
+  "help-desk-support-outsourcing": {
+    "heading": "Carry approved diagnostic evidence through a shift transfer",
+    "example": "A caller can open one approved application but another fails after a change. Record the affected environment, symptoms, and checks already completed in the ticket. Send it with the next update time to the group that owns the application.",
+    "question": "How is the handoff useful when the issue cannot be reproduced?",
+    "answer": "Record the observation time, affected version, what the user expected, and which approved checks succeeded. The specialist can then compare the report with known cases."
+  },
+  "inactive-account-reactivation": {
+    "heading": "Respect a new contact preference during a reactivation pilot",
+    "example": "A customer expresses interest but requests contact through a different approved channel. Record the preference and stop scheduled touches that conflict with it. Hand the account owner the customer’s request and any eligibility questions that still need review.",
+    "question": "When is an interested contact counted as reactivated?",
+    "answer": "Use the campaign’s approved definition and report interest and completed reactivation as separate outcomes."
+  },
+  "inbound-call-handling": {
+    "heading": "Keep a voicemail transfer from turning into two callbacks",
+    "example": "A caller reaches a department through the main queue while an earlier voicemail is already assigned. Link the live call to the original case and give the department the caller’s latest request and best approved contact window.",
+    "question": "Who follows up when a transfer and voicemail address one issue?",
+    "answer": "Identify one accountable callback owner. Record completed and pending contact attempts on the same case."
+  },
+  "insurance-claims-intake-call-center-services": {
+    "heading": "Track a missing attachment through claims intake",
+    "example": "An initial loss report arrives with a policy reference but lacks supporting documentation required by the insurer’s intake checklist. Record the approved initial details and filing time, then route the incomplete item to the insurer’s designated owner with the missing material identified.",
+    "question": "Can the intake agent decide whether the claim is covered?",
+    "answer": "The insurer’s authorized claims team reviews coverage and disposition. The intake team records the report, tracks incomplete fields, and routes it according to the agreed procedure."
+  },
+  "live-chat-support-outsourcing-services": {
+    "heading": "Keep a chat open when a follow-up moves to email",
+    "example": "A shopper needs to provide a document through the approved private channel. Record what the chat already established, give the customer the approved follow-up route, and assign the case so the receiving team can respond without re-asking routine questions.",
+    "question": "What should a cross-channel handoff retain?",
+    "answer": "Carry the case ID, approved customer context, handoff channel, and next response time. Keep sensitive material in the designated system."
+  },
+  "loyalty-and-account-help-support": {
+    "heading": "Reconcile reward history before promising an account change",
+    "example": "A customer shows a purchase that is absent from visible rewards history. Check the authorized source and capture the purchase date, eligible account, and pending status. Send the issue to the loyalty owner if it requires an adjustment.",
+    "question": "Who can add or reverse a points adjustment?",
+    "answer": "The program’s authorized owner decides under its rules. The agent can explain verified status and prepare the evidence for review."
+  },
+  "multilingual-customer-support-outsourcing": {
+    "heading": "Verify who can take over a language-specific exception",
+    "example": "A case starts in one language and later needs an escalation in another. Preserve the accepted customer wording, make the preferred language visible, and send the policy question to the correct language queue with an expected response time.",
+    "question": "What if the specialist cannot reply in the preferred language?",
+    "answer": "Use the program’s approved interpretation or callback arrangement and confirm who owns the next customer update."
+  },
+  "omnichannel-customer-support": {
+    "heading": "Check the latest customer commitment before sending another reply",
+    "example": "A customer receives a status update by email while a social message still awaits a response. Link the two contacts to the same case and confirm what the customer has already been told. Reply with the current status using the appropriate channel and case owner.",
+    "question": "What does a handoff need when a public message goes private?",
+    "answer": "Keep the public conversation reference and the approved private channel connected. Record who owns the next reply and which information the public channel may display."
+  },
+  "operations-support": {
+    "heading": "Test a revised queue rule on both ordinary and unusual cases",
+    "example": "A process owner proposes a new route for service-change requests. Test one routine item and one item with a pending commercial decision. Record the routes under the old and proposed rule, then give the reviewer the unresolved case and test outcome.",
+    "question": "What should be reviewed before switching the rule on?",
+    "answer": "Check the named queue, backup owner, and next response time for each example. Confirm who can revise the rule if a missed route is found."
+  },
+  "order-management-support": {
+    "heading": "Reconcile replacement and original-order records",
+    "example": "A replacement is approved while the original order still has an open invoice question. Link the replacement to the original item and show shipment, billing, and customer updates separately. Route billing decisions to the authorized owner.",
+    "question": "Can a replacement close the original case automatically?",
+    "answer": "Use the store’s closure rules. Track the original case’s remaining billing or communication action until the responsible owner confirms it."
+  },
+  "order-taking-service": {
+    "heading": "Check the accepted order before committing to delivery",
+    "example": "A caller asks to add a product after an order has been submitted. Verify the original order’s status and use the merchant’s amendment instructions. Separate confirmed and proposed items in the handoff so fulfillment can see what has been authorized.",
+    "question": "What goes in an order amendment record?",
+    "answer": "Include original order ID, requested quantity and SKU, approval state, and any customer update still due."
+  },
+  "outbound-appointment-setting": {
+    "heading": "Review a reschedule before releasing the first slot",
+    "example": "A contact proposes a different time but the calendar owner has yet to confirm. Log the pending request and leave the old booking or hold in the state required by the calendar rules. Close the old slot after the new appointment has the required confirmation.",
+    "question": "How can the receiving team spot a provisional meeting?",
+    "answer": "Show confirmation status, outstanding approver, and expiry alongside the calendar entry. Use the agreed booked status only after the required steps are complete."
+  },
+  "outbound-sales-lead-generation-calls": {
+    "heading": "Separate a request for information from a sales-ready handoff",
+    "example": "A contact asks for a product overview before discussing timing. Record the actual question and permitted follow-up, and label the contact using the campaign’s approved qualification rule. Give sales the evidence for next steps without advancing the stage early.",
+    "question": "Who confirms whether a lead meets the campaign criteria?",
+    "answer": "The sales or campaign owner approves the criteria and reviews ambiguous cases. Keep the observed conversation and disposition available to that reviewer."
+  },
+  "outsourced-sales-support": {
+    "heading": "Preserve the quote reference through an ownership change",
+    "example": "An account transfers to a new salesperson while an older quote awaits approval. Link the draft version and decision deadline to the handoff. Keep the buyer’s request distinct from pricing or terms that the authorized owner still needs to approve.",
+    "question": "What should the new owner see before replying?",
+    "answer": "Show the customer’s request, latest approved materials, proposed changes, and next response due. Record separately where a commercial decision remains open."
+  },
+  "proactive-customer-notification-calls": {
+    "heading": "Hold an alert when the underlying status changes",
+    "example": "A scheduled service notification concerns an interruption that has already been resolved. Have the campaign owner confirm the current affected audience and approved message, then revise or suppress the scheduled contact under the service rules.",
+    "question": "How are failed or unnecessary calls recorded?",
+    "answer": "Use separate dispositions for unsuccessful attempts and contacts removed because the message or timing changed. Preserve the source and last review time."
+  },
+  "reporting-and-qa": {
+    "heading": "Explain a score change after the review sample changes",
+    "example": "A dashboard shows fewer missed disclosures after the team changes which calls it samples. Keep the old and new sampling rules, call types, and reporting cutoffs visible. Bring a matched sample to calibration before attributing the change to coaching.",
+    "question": "What goes into an auditable QA summary?",
+    "answer": "Include the scorecard version, sample membership rules, open interpretations, and reviewer decision. Keep examples tied to restricted source records."
+  },
+  "sdr-outsourcing": {
+    "heading": "Coalesce outreach and coaching around one measurable disposition",
+    "example": "Several contacts attend meetings but the account team returns the handoffs because the stated purpose is missing. Review the invitation and actual call notes together. Agree what must be recorded and test the new handoff on an approved sample before using it to score the team.",
+    "question": "Where do coaching decisions show up in the workflow?",
+    "answer": "Record the agreed standard, sample used, and the coach’s next check. Maintain the actual campaign disposition separately from coaching notes."
+  },
+  "shopify-store-customer-support": {
+    "heading": "Trace a store order across split fulfillment",
+    "example": "A buyer asks why one item arrived while the storefront lists the order as fulfilled. Review the individual fulfillment and tracking records, then tell the customer only what the verified status supports. Give the store owner a record of the unsettled item and next update.",
+    "question": "What should agents do when the store and carrier disagree?",
+    "answer": "Record the latest events in both sources and route the mismatch through the store’s approved owner. Keep the customer updated using confirmed facts."
+  },
+  "survey-and-feedback-calls": {
+    "heading": "Handle a request for follow-up separately from survey coding",
+    "example": "A respondent answers the questionnaire and asks for a callback about a service issue. Keep the answer in the survey dataset under the approved rule. Route the follow-up independently with permitted contact details and a due date.",
+    "question": "Which items belong in the response summary?",
+    "answer": "Include survey answers according to the approved reporting rules. Record case follow-ups separately for authorized staff to act on."
+  },
+  "tier-one-technical-support": {
+    "heading": "Hand over an issue that returns after an approved workaround",
+    "example": "A user reports the same symptom again after an approved restart restored access temporarily. Record both occurrences, environment, and timed observations. Send the recurring case to the authorized technical owner with the temporary outcome already documented.",
+    "question": "Should tier one repeat a workaround after a recurrence?",
+    "answer": "Follow the approved support playbook. Flag repeat incidents with the earlier ticket history so the escalation owner can decide the next diagnostic step."
+  },
+  "tsr-compliant-outbound-calling": {
+    "heading": "Check which approved script applies after a list refresh",
+    "example": "A new lead file includes records from two consent sources while the script library has recently changed. Separate the sources, apply approved eligibility and suppression controls, and have the campaign owner confirm the eligible audience and script version before use.",
+    "question": "Who reviews a record with unclear eligibility?",
+    "answer": "Send the documented source, permission state, and last contact outcome to the authorized policy reviewer. Keep the record outside the calling queue until its status is confirmed."
+  },
+  "win-back-campaign-design": {
+    "heading": "Approve follow-up rules before judging the pilot",
+    "example": "The first pilot receives interest from former customers who left for different reasons. Tag the known cancellation reason and response without adding an offer the owner has yet to approve. Use the pilot to review segments, permissions, and next steps before increasing volume.",
+    "question": "What should the campaign owner review after a small pilot?",
+    "answer": "Review reachable and suppressed contacts, response reasons, approved offer use, and the handoffs that actually need a sales or service decision."
+  },
+  "workforce-reporting-support": {
+    "heading": "Reconcile workload and coverage across shift boundaries",
+    "example": "An overnight shift spans two reporting days while demand is grouped by local calendar date. Use an agreed time zone and shift definition, show the approved allocation in the report, and send the workforce lead any hours that cross the reporting boundary.",
+    "question": "How should a coverage report handle split shifts?",
+    "answer": "Identify which shifts span reporting periods and show how hours are assigned. Have the workforce owner confirm the basis before comparing demand and staffing."
+  }
+}

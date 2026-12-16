@@ -1,3 +1,4 @@
+import { ServiceReviewExample } from "./ServiceReview";
 import sections from "./operating-notes.json";
 
 type OperatingNote = {
@@ -19,6 +20,7 @@ export function OperatingNotes({ slug, className }: { slug: string; className: s
       {note.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
       <h3>{note.question}</h3>
       <p>{note.answer}</p>
+      <ServiceReviewExample slug={slug} />
     </section>
   );
 }

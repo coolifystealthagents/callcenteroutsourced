@@ -1,3 +1,4 @@
+import { ServiceReviewExample, ServiceReviewQuestion } from "./ServiceReview";
 import Image from 'next/image';
 import Link from 'next/link';
 import data from './confirmed-offerings.json';
@@ -56,7 +57,7 @@ export function ConfirmedDirectory() {
   </section>;
 }
 
-export function ConfirmedOffering({ offering }: { offering: Offering }) {
+export function ConfirmedOffering({ offering, slug }: { offering: Offering; slug: string }) {
   return <article className="confirmed-offering">
     <header className="confirmed-hero">
       <div>
@@ -79,6 +80,7 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
     </section>
     <section id="offering-example" className="confirmed-band confirmed-example">
       <h2>How a real exception reaches the right owner</h2><p>{offering.example}</p>
+      <ServiceReviewExample slug={slug} />
       {offering.editorial?.sections.slice(2).map((section) => (
         <div key={section.heading}>
           <h3>{section.heading}</h3>
@@ -93,6 +95,7 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
       <h2>Questions before starting</h2>
       <details><summary>What should be included in the first example?</summary><p>{offering.deliverable} Use fictional or redacted records when scoping the work.</p></details>
       <details><summary>Where do exceptions go?</summary><p>{offering.owner}</p></details>
+      <ServiceReviewQuestion slug={slug} />
       {offering.editorial?.questions.map(({ question, answer }) => (
         <details key={question}><summary>{question}</summary><p>{answer}</p></details>
       ))}
