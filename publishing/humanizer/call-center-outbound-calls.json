@@ -1,0 +1,31 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-center-outbound-calls.before.md",
+  "before_sha256": "83e083b97a432a448030252174a48ddde44d6c4e3bc07cd6eea6d87ca1e248dc",
+  "audit_path": "publishing/humanizer/call-center-outbound-calls.audit.md",
+  "final_sha256": "94f50fc3860fde68f7621764fa665a066a533314eb08207f7e6160a13999dca1",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Call Center Outbound Calls",
+    "Overview of outbound call centers",
+    "Benefits of outbound call center software",
+    "Effective outbound call strategies",
+    "Challenges in outbound calling",
+    "Tips to improve customer connection rates",
+    "Frequently asked questions",
+    "What is an outbound call center?",
+    "What tools help an outbound team?",
+    "What rules apply to outbound calls?",
+    "How can a team raise its connection rate?",
+    "When should a team hand off a call to inbound support?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
