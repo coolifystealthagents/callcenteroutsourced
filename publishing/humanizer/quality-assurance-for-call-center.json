@@ -1,0 +1,31 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/quality-assurance-for-call-center.before.md",
+  "before_sha256": "aa23fbb4f7a0df9ce9b276265969ca4293ac280a445f62ae32e47bd5f2ffaa9d",
+  "audit_path": "publishing/humanizer/quality-assurance-for-call-center.audit.md",
+  "final_sha256": "6b3fd7807cb56f7f2dfa4addefeaba0839ecd0e131b15cf6e429ad372665f310",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Quality Assurance for Call Center",
+    "Importance of quality assurance in call centers",
+    "Common QA practices and methodologies",
+    "Overview of top QA software tools",
+    "Measuring and improving agent performance",
+    "Future trends in call center QA",
+    "Frequently asked questions",
+    "What is quality assurance for a call center?",
+    "How often should a team review calls?",
+    "What should a QA scorecard include?",
+    "Can AI replace human reviewers?",
+    "Which metrics matter most?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
