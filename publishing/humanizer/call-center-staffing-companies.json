@@ -1,0 +1,31 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/call-center-staffing-companies.before.md",
+  "before_sha256": "97d2fab7b3f2b928a16ed9b84d4471e9f0e012c165287074896ba7986d8201d6",
+  "audit_path": "publishing/humanizer/call-center-staffing-companies.audit.md",
+  "final_sha256": "905baac08e0cd88014e1c6df8886578151d2f0489d547062d3550a8fe8e18c79",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "call center staffing companies",
+    "Role of staffing companies in call center recruitment",
+    "Benefits of using staffing agencies",
+    "Top staffing companies and their specialties",
+    "How to select the right staffing partner",
+    "Trends in call center staffing",
+    "Frequently asked questions",
+    "What do call center staffing companies do?",
+    "What is the difference between temporary and temp-to-hire staffing?",
+    "How do I choose a staffing partner for my call center?",
+    "What skills should a staffing firm screen for?",
+    "Do call center jobs still grow?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
