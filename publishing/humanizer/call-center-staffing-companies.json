@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/call-center-staffing-companies.before.md",
   "before_sha256": "97d2fab7b3f2b928a16ed9b84d4471e9f0e012c165287074896ba7986d8201d6",
   "audit_path": "publishing/humanizer/call-center-staffing-companies.audit.md",
-  "final_sha256": "905baac08e0cd88014e1c6df8886578151d2f0489d547062d3550a8fe8e18c79",
+  "final_sha256": "2501c882a775807da4dfe1767c654cfe189b80431fcc6b186d1651c63c8a0862",
   "passes": [
     "humanize",
     "audit",

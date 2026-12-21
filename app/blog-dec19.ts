@@ -9,8 +9,8 @@ export const december19BlogBatch:readonly BlogPost[]=[
   "minutes": 8,
   "keyword": "call center staffing companies",
   "heroImage": "/dec19/call-center-staffing-companies.png",
-  "published": "2026-12-19",
-  "updated": "2026-12-19",
+  "published": "2026-12-21",
+  "updated": "2026-12-21",
   "intro": "Call center staffing companies help firms find people for calls, chats, and emails. They check skills and help with the hire. Your firm still runs the floor and sets the rules.",
   "opening": [
     "Call center staffing companies help firms find people for calls, chats, and emails. They check skills and help with the hire. Your firm still runs the floor and sets the rules.",

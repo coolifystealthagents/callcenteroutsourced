@@ -11,3 +11,7 @@ Reviewed the complete pre-edit draft (`call-center-staffing-companies.before.md`
 ## Facts preserved
 
 All 11 numbered citations map to the same sources. BLS figures (2,666,000 jobs in 2025, $21.53 May 2025 median pay, 5 percent projected decline from 2025 to 2035, about 289,500 yearly openings), American Staffing Association figures (about 11 million workers a year, 2.4 percent yearly growth in October 2026), and every firm profile claim remain intact. The metadata title and description match the pinned brief.
+
+## Metadata refresh 2026-12-21
+
+Publication date frontmatter moved from 2026-12-19 to 2026-12-21 for the 2026-12-21 publishing window. No prose, headings, links, facts or citations changed, so the humanize, audit and final_fix findings above still apply.
