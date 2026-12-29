@@ -80,6 +80,7 @@ import { december16BlogBatch } from './blog-dec16';
 import { december17BlogBatch } from './blog-dec17';
 import { december18BlogBatch } from './blog-dec18';
 import { december19BlogBatch } from './blog-dec19';
+import { december29BlogBatch } from './blog-dec29';
 
 export const site = {
   "domain": "CallCenterOutsourced.com",
@@ -187,6 +188,23 @@ export const services = [
     ]
   }
 ] as const;
+export type BlogTable = {
+  headers: readonly string[];
+  rows: readonly (readonly string[])[];
+};
+
+export type BlogList = {
+  ordered?: boolean;
+  items: readonly string[];
+};
+
+export type BlogSubsection = {
+  title: string;
+  paragraphs?: readonly string[];
+  lists?: readonly BlogList[];
+  table?: BlogTable;
+};
+
 export type BlogPost = {
   slug: string;
   /** Optional renderer choice for newer owner-format articles. */
@@ -207,6 +225,9 @@ export type BlogPost = {
     body?: string;
     paragraphs?: readonly string[];
     items?: readonly string[];
+    lists?: readonly BlogList[];
+    table?: BlogTable;
+    subsections?: readonly BlogSubsection[];
   }[];
   stats?: readonly { value: string; label: string; note: string; source: number }[];
   controlTable?: readonly { data: string; agent: string; manager: string }[];
@@ -1030,7 +1051,7 @@ const cleanAugust11Editorial = (value: unknown): unknown => {
 
 const august18Gate3Batch: readonly BlogPost[] = [august18Gate301, august18Gate302, august18Gate303, august18Gate304, august18Gate305, august18Gate306, august18Gate307, august18Gate308, august18Gate309, august18Gate310, august18Gate311, august18Gate312, august18Gate313, august18Gate314, august18Gate315, august18Gate316, august18Gate317, august18Gate318, august18Gate319, august18Gate320, august18Gate321, august18Gate322];
 const september3NonConflictingBatch: readonly BlogPost[] = september3BlogBatch.filter((post) => !august21BlogBatch.some((accepted) => accepted.slug === post.slug));
-const routedBlogPosts = [...baseBlogPosts, ...dailyBlogBatch, ...december15BlogBatch, ...december16BlogBatch, ...december17BlogBatch, ...december18BlogBatch, ...december19BlogBatch, ...august11BlogBatch.map(post => cleanAugust11Editorial(post) as BlogPost), ...august13ReplacementBlogBatch, ...august14BlogBatch, ...august17BlogBatch, ...august18BlogBatch, ...august18Gate3Batch, ...august19BlogBatch, ...august20BlogBatch, ...august21BlogBatch, ...september3NonConflictingBatch, ...august31BlogBatch, ...september1BlogBatch, ...september2BlogBatch, ...september4BlogBatch, ...september7BlogBatch, ...september8BlogBatch, ...september9BlogBatch, ...september10BlogBatch, ...september11BlogBatch, ...september14BlogBatch, ...september18BlogBatch, ...september22BlogBatch, ...september23BlogBatch, ...september24BlogBatch, ...september25BlogBatch, ...september28BlogBatch, ...october2BlogBatch, ...october5BlogBatch, ...october9BlogBatch, ...october12BlogBatch, ...october13BlogBatch, ...october22BlogBatch, ...october26BlogBatch, ...november16BlogBatch, ...november17BlogBatch, ...november18BlogBatch, ...november19BlogBatch, ...november20BlogBatch, ...november21BlogBatch, ...november22BlogBatch, ...november23BlogBatch, ...november24BlogBatch, ...november12BlogBatch, ...november11BlogBatch, ...november10BlogBatch,
+const routedBlogPosts = [...baseBlogPosts, ...dailyBlogBatch, ...december15BlogBatch, ...december16BlogBatch, ...december17BlogBatch, ...december18BlogBatch, ...december19BlogBatch, ...december29BlogBatch, ...august11BlogBatch.map(post => cleanAugust11Editorial(post) as BlogPost), ...august13ReplacementBlogBatch, ...august14BlogBatch, ...august17BlogBatch, ...august18BlogBatch, ...august18Gate3Batch, ...august19BlogBatch, ...august20BlogBatch, ...august21BlogBatch, ...september3NonConflictingBatch, ...august31BlogBatch, ...september1BlogBatch, ...september2BlogBatch, ...september4BlogBatch, ...september7BlogBatch, ...september8BlogBatch, ...september9BlogBatch, ...september10BlogBatch, ...september11BlogBatch, ...september14BlogBatch, ...september18BlogBatch, ...september22BlogBatch, ...september23BlogBatch, ...september24BlogBatch, ...september25BlogBatch, ...september28BlogBatch, ...october2BlogBatch, ...october5BlogBatch, ...october9BlogBatch, ...october12BlogBatch, ...october13BlogBatch, ...october22BlogBatch, ...october26BlogBatch, ...november16BlogBatch, ...november17BlogBatch, ...november18BlogBatch, ...november19BlogBatch, ...november20BlogBatch, ...november21BlogBatch, ...november22BlogBatch, ...november23BlogBatch, ...november24BlogBatch, ...november12BlogBatch, ...november11BlogBatch, ...november10BlogBatch,
   ...november09BlogBatch,
   ...november08BlogBatch, ...november07BlogBatch, ...november06BlogBatch, ...november05BlogBatch, ...november04BlogBatch, ...november03BlogBatch, ...november02BlogBatch, ...november01BlogBatch, ...october28BlogBatch, ...october27BlogBatch].reduce((posts, post) => {
   const withoutDuplicate = posts.filter((existing) => existing.slug !== post.slug);

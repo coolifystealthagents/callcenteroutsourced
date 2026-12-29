@@ -1,9 +1,10 @@
 import type {ReactNode} from 'react';
-import type {BlogPost} from './data';
+import type {BlogList,BlogPost,BlogTable} from './data';
 import {site} from './data';
 import './owner-blog.css';
 
 type Banner = { label: string; title: string; body: string; href: string; cta: string };
+type TocItem = { id: string; label: string; level: 2 | 3 };
 
 function displayDate(value: string | undefined) {
   if (!value) return '';
@@ -13,16 +14,34 @@ function displayDate(value: string | undefined) {
 
 function renderInline(text: string): ReactNode[] {
   const nodes: ReactNode[] = [];
-  const pattern = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+  const pattern = /\*\*([^*]+)\*\*|\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
   let last = 0;
   let match: RegExpExecArray | null;
   while ((match = pattern.exec(text)) !== null) {
     if (match.index > last) nodes.push(text.slice(last, match.index));
-    nodes.push(<a href={match[2]} key={`${match.index}-${match[2]}`}>{match[1]}</a>);
+    if (match[1] !== undefined) {
+      nodes.push(<strong key={`${match.index}-bold`}>{match[1]}</strong>);
+    } else {
+      nodes.push(<a href={match[3]} key={`${match.index}-${match[3]}`}>{match[2]}</a>);
+    }
     last = match.index + match[0].length;
   }
   if (last < text.length) nodes.push(text.slice(last));
   return nodes;
+}
+
+function ListBlock({ list }: { list: BlogList }) {
+  const items = list.items.map((item, index) => <li key={`${index}-${item}`}>{renderInline(item)}</li>);
+  return list.ordered ? <ol className="owner-list">{items}</ol> : <ul className="owner-list">{items}</ul>;
+}
+
+function TableBlock({ table, label }: { table: BlogTable; label: string }) {
+  return <div className="owner-table-wrap" role="region" aria-label={`${label} table`} tabIndex={0}>
+    <table>
+      <thead><tr>{table.headers.map(header => <th scope="col" key={header}>{header}</th>)}</tr></thead>
+      <tbody>{table.rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => cellIndex === 0 ? <th scope="row" key={cellIndex}>{cell}</th> : <td key={cellIndex}>{cell}</td>)}</tr>)}</tbody>
+    </table>
+  </div>;
 }
 
 function Banner({ banner, position }: { banner: Banner; position: 'top' | 'middle' | 'bottom' }) {
@@ -42,9 +61,15 @@ export function OwnerBlogPost({ post }: { post: BlogPost }) {
   const faqs = post.faqs ?? [];
   const sources = post.sources ?? [];
   const sections = post.sections;
-  const toc = [
-    ...sections.map((section, index) => ({ id: `article-section-${index + 1}`, label: section.title })),
-    ...(faqs.length ? [{ id: 'article-faq', label: 'Frequently Asked Questions' }] : []),
+  const toc: TocItem[] = [
+    ...sections.flatMap((section, index) => {
+      const id = `article-section-${index + 1}`;
+      return [
+        { id, label: section.title, level: 2 as const },
+        ...(section.subsections ?? []).map((subsection, subIndex) => ({ id: `${id}-${subIndex + 1}`, label: subsection.title, level: 3 as const })),
+      ];
+    }),
+    ...(faqs.length ? [{ id: 'article-faq', label: 'Frequently Asked Questions', level: 2 as const }] : []),
   ];
   const topBanner = banners[0];
   const middleBanner = banners[1];
@@ -69,17 +94,29 @@ export function OwnerBlogPost({ post }: { post: BlogPost }) {
         <details className="owner-mobile-toc">
           <summary>On this page</summary>
           <nav aria-label="Mobile table of contents">
-            <ol>{toc.map(item => <li key={item.id}><a href={`#${item.id}`}>{item.label}</a></li>)}</ol>
+            <ol>{toc.map(item => <li key={item.id}><a className={item.level === 3 ? 'toc-level-3' : undefined} href={`#${item.id}`}>{item.label}</a></li>)}</ol>
           </nav>
         </details>
         <div className="owner-article-main">
-          {opening.map((paragraph, index) => <p key={paragraph} className={index === 0 ? 'owner-intro' : undefined}>{renderInline(paragraph)}</p>)}
+          {opening.map((paragraph, index) => <p key={`${index}-${paragraph}`} className={index === 0 ? 'owner-intro' : undefined}>{renderInline(paragraph)}</p>)}
           {topBanner && <Banner banner={topBanner} position="top" />}
           {sections.map((section, index) => {
             const id = `article-section-${index + 1}`;
             return <section key={id} aria-labelledby={id}>
               <h2 id={id}>{section.title}</h2>
-              {section.paragraphs?.map(paragraph => <p key={paragraph}>{renderInline(paragraph)}</p>)}
+              {section.paragraphs?.map((paragraph, pIndex) => <p key={`${id}-p-${pIndex}`}>{renderInline(paragraph)}</p>)}
+              {section.table && <TableBlock table={section.table} label={section.title} />}
+              {section.items?.map((item, itemIndex) => <p key={`${id}-item-${itemIndex}`}>{renderInline(item)}</p>)}
+              {section.lists?.map((list, listIndex) => <ListBlock list={list} key={`${id}-list-${listIndex}`} />)}
+              {(section.subsections ?? []).map((subsection, subIndex) => {
+                const subId = `${id}-${subIndex + 1}`;
+                return <div className="owner-subsection" key={subId}>
+                  <h3 id={subId}>{subsection.title}</h3>
+                  {subsection.paragraphs?.map((paragraph, pIndex) => <p key={`${subId}-p-${pIndex}`}>{renderInline(paragraph)}</p>)}
+                  {subsection.table && <TableBlock table={subsection.table} label={subsection.title} />}
+                  {subsection.lists?.map((list, listIndex) => <ListBlock list={list} key={`${subId}-list-${listIndex}`} />)}
+                </div>;
+              })}
               {index === 2 && middleBanner && <Banner banner={middleBanner} position="middle" />}
             </section>;
           })}
@@ -103,7 +140,7 @@ export function OwnerBlogPost({ post }: { post: BlogPost }) {
           <div className="owner-sidebar-card owner-toc">
             <nav aria-labelledby="owner-toc-heading">
               <h2 id="owner-toc-heading">On this page</h2>
-              <ol>{toc.map(item => <li key={item.id}><a href={`#${item.id}`}>{item.label}</a></li>)}</ol>
+              <ol>{toc.map(item => <li key={item.id}><a className={item.level === 3 ? 'toc-level-3' : undefined} href={`#${item.id}`}>{item.label}</a></li>)}</ol>
             </nav>
           </div>
           <div className="owner-sidebar-card owner-consult-card">
