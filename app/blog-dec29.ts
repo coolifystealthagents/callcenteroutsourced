@@ -82,7 +82,8 @@ export const december29BlogBatch:readonly BlogPost[]=[
             "title": "Scorecards and evaluation forms",
             "paragraphs": [
               "A good form turns a vague review into a set of clear questions. It should match the work your agents actually do. A billing team needs other questions than a tech support team.",
-              "The strongest forms use a few categories, not dozens of small items. Each item should describe a behavior someone can observe. \"Did the agent ask for the account name?\" is clearer than \"Was the agent professional?\"",
+              "The strongest forms use a few categories, not dozens of small items. Each item should describe a behavior someone can observe.",
+              "\"Did the agent ask for the account name?\" is clearer than \"Was the agent professional?\"",
               "A form also needs a path to appeal. An agent should be able to question a score.",
               "They may think the score is wrong. That keeps the process fair and helps the team fix bad questions."
             ]
@@ -751,7 +752,8 @@ export const december29BlogBatch:readonly BlogPost[]=[
             "paragraphs": [
               "A clear item points to a real action. \"Did the agent ask for the account number?\" can be checked.",
               "A vague item like \"Was the agent good?\" is hard to score. Two scorers may not agree.",
-              "Avoid two questions in one line. \"Did the agent ask for the account number and confirm the email?\" should be split. If it's not split, two scorers may score it in other ways."
+              "Avoid two questions in one line. \"Did the agent ask for the account number and confirm the email?\" should be split.",
+              "If it's not split, two scorers may score it in other ways."
             ]
           },
           {

@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/call-center-quality-assurance-software.before.md",
   "before_sha256": "d0437f0190a05f2ed74bab6c2609a287ae5a2ce1d8434eca7679a2da242ce884",
   "audit_path": "publishing/humanizer/call-center-quality-assurance-software.audit.md",
-  "final_sha256": "dd85e39d2f182a5df1d55352716425baab21fd91bc13367e798d5172edcdd970",
+  "final_sha256": "32d9cf6000d700f1113f55cc2510505549744e2ca4b86785a9abe3a42e6d4d9a",
   "passes": [
     "humanize",
     "audit",
