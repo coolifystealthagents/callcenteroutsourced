@@ -55,12 +55,32 @@ function Banner({ banner, position }: { banner: Banner; position: 'top' | 'middl
   </aside>;
 }
 
+function middleSectionIndex(sections: BlogPost['sections']) {
+  if (sections.length <= 3) return -1;
+  const weights = sections.map(section => JSON.stringify(section).length);
+  const total = weights.reduce((sum, weight) => sum + weight, 0);
+  if (total <= 0) return Math.floor(sections.length / 2) - 1;
+  let running = 0;
+  let bestIndex = 0;
+  let bestDistance = Infinity;
+  for (let index = 0; index < sections.length - 1; index += 1) {
+    running += weights[index];
+    const distance = Math.abs(running / total - 0.5);
+    if (distance < bestDistance) {
+      bestDistance = distance;
+      bestIndex = index;
+    }
+  }
+  return bestIndex;
+}
+
 export function OwnerBlogPost({ post }: { post: BlogPost }) {
   const opening = post.opening?.length ? post.opening : [post.intro];
   const banners = post.banners ?? [];
   const faqs = post.faqs ?? [];
   const sources = post.sources ?? [];
   const sections = post.sections;
+  const middleBannerIndex = middleSectionIndex(sections);
   const toc: TocItem[] = [
     ...sections.flatMap((section, index) => {
       const id = `article-section-${index + 1}`;
@@ -117,7 +137,7 @@ export function OwnerBlogPost({ post }: { post: BlogPost }) {
                   {subsection.lists?.map((list, listIndex) => <ListBlock list={list} key={`${subId}-list-${listIndex}`} />)}
                 </div>;
               })}
-              {index === 2 && middleBanner && <Banner banner={middleBanner} position="middle" />}
+              {index === middleBannerIndex && middleBanner && <Banner banner={middleBanner} position="middle" />}
             </section>;
           })}
           {sections.length <= 3 && middleBanner && <Banner banner={middleBanner} position="middle" />}
